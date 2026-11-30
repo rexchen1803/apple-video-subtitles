@@ -121,7 +121,7 @@ https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/main/surge/a
 </p>
 
 <p align="center">
-<picture><source media="(max-width: 1279px)" srcset="assets/readme/thanks-mobile.svg"><img src="assets/readme/thanks.svg" alt="感谢使用！喜欢项目可以点个星星支持，关注以获取更多有趣项目。"></picture>
+<picture><source media="(max-width: 1279px)" srcset="assets/readme/thanks-mobile.svg"><img src="assets/readme/thanks.svg" alt="感谢体验！喜欢项目可以点个星星支持。欢迎关注，获取更新通知及更多支持。"></picture>
 </p>
 
 <p align="center">
