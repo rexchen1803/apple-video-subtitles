@@ -1,5 +1,5 @@
 name: Apple TV 中文字幕
-desc: v261126a；Apple TV F1 和影视中文字幕，使用需开启 MitM 并安装、信任证书；GitHub：rexchen1803
+desc: v261130a；Apple TV F1 和影视中文字幕，使用需开启 MitM 并安装、信任证书；GitHub：rexchen1803
 
 http:
   mitm:
@@ -649,10 +649,25 @@ http:
       type: request
       require-body: false
       timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_qatar_live_preview\/master\.m3u8(?:\?.*)?$'
+      name: F1.Preview.QA.Master.request
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_qatar_live_preview\/zh\/index\.m3u8(?:\?.*)?$'
+      name: F1.Preview.QA.Playlist.request
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_qatar_live_preview\/zh\/seg-\d{3}\.vtt(?:\?.*)?$'
+      name: F1.Preview.QA.VTT.request
+      type: request
+      require-body: false
+      timeout: 30
 
 script-providers:
   apple-tv-playback-host-workaround:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/35b5421e5efa54ff5d0617bcebec57eed325158a/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/uts-redirect.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/ee8a7c75813f724fd87d42692964c19f6eb9afd8/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/uts-redirect.js
     interval: 86400
   f1-replay-track-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/35b5421e5efa54ff5d0617bcebec57eed325158a/payloads/stash/runtime/f1/replay_track_master.js
@@ -1025,4 +1040,13 @@ script-providers:
     interval: 86400
   F1.Preview.LV.VTT.request:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/35b5421e5efa54ff5d0617bcebec57eed325158a/payloads/stash/f1/previews/2026/21-las-vegas/vtt.js
+    interval: 86400
+  F1.Preview.QA.Master.request:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/ee8a7c75813f724fd87d42692964c19f6eb9afd8/payloads/stash/f1/previews/2026/22-qatar/master.js
+    interval: 86400
+  F1.Preview.QA.Playlist.request:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/ee8a7c75813f724fd87d42692964c19f6eb9afd8/payloads/stash/f1/previews/2026/22-qatar/playlist.js
+    interval: 86400
+  F1.Preview.QA.VTT.request:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/ee8a7c75813f724fd87d42692964c19f6eb9afd8/payloads/stash/f1/previews/2026/22-qatar/vtt.js
     interval: 86400
