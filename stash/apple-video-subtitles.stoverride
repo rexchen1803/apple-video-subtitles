@@ -1,5 +1,5 @@
 name: Apple TV 中文字幕
-desc: v261201a；Apple TV F1 和影视中文字幕，使用需开启 MitM 并安装、信任证书；GitHub：rexchen1803
+desc: v261201b；Apple TV F1 和影视中文字幕，使用需开启 MitM 并安装、信任证书；GitHub：rexchen1803
 
 http:
   mitm:
@@ -679,10 +679,80 @@ http:
       type: request
       require-body: false
       timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_race_in_30_master\/(?:22-qatar|21-las-vegas|20-sao-paulo|19-mexico|18-united-states|17-singapore|16-bahrain-malaysia|15-azerbaijan|14-spain-madrid|13-italy-monza|12-netherlands|11-hungary|10-belgium|09-great-britain|08-austria|07-barcelona-catalunya|06-monaco|05-canada|04-miami|03-japan)\/index\.m3u8(?:\?.*)?$'
+      name: f1-race-in-30-master
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_race_in_30_zh\/(?:22-qatar|21-las-vegas|20-sao-paulo|19-mexico|18-united-states)\/index\.m3u8(?:\?.*)?$'
+      name: f1-race-in-30-playlist-1
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_race_in_30_zh\/(?:22-qatar|21-las-vegas|20-sao-paulo|19-mexico|18-united-states)\/(?:slate|seg-\d{3})\.webvtt(?:\?.*)?$'
+      name: f1-race-in-30-vtt-1
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_race_in_30_zh\/(?:17-singapore|16-bahrain-malaysia|15-azerbaijan|14-spain-madrid|13-italy-monza)\/index\.m3u8(?:\?.*)?$'
+      name: f1-race-in-30-playlist-2
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_race_in_30_zh\/(?:17-singapore|16-bahrain-malaysia|15-azerbaijan|14-spain-madrid|13-italy-monza)\/(?:slate|seg-\d{3})\.webvtt(?:\?.*)?$'
+      name: f1-race-in-30-vtt-2
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_race_in_30_zh\/(?:12-netherlands|11-hungary|10-belgium|09-great-britain|08-austria)\/index\.m3u8(?:\?.*)?$'
+      name: f1-race-in-30-playlist-3
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_race_in_30_zh\/(?:12-netherlands|11-hungary|10-belgium|09-great-britain|08-austria)\/(?:slate|seg-\d{3})\.webvtt(?:\?.*)?$'
+      name: f1-race-in-30-vtt-3
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_race_in_30_zh\/(?:07-barcelona-catalunya|06-monaco|05-canada|04-miami|03-japan)\/index\.m3u8(?:\?.*)?$'
+      name: f1-race-in-30-playlist-4
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_race_in_30_zh\/(?:07-barcelona-catalunya|06-monaco|05-canada|04-miami|03-japan)\/(?:slate|seg-\d{3})\.webvtt(?:\?.*)?$'
+      name: f1-race-in-30-vtt-4
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_highlights_8_master\/(?:01-australia|02-china|03-japan|04-miami|05-canada|06-monaco|07-barcelona-catalunya|08-austria|09-great-britain|10-belgium|11-hungary|12-netherlands|13-italy-monza|14-spain-madrid|15-azerbaijan|16-bahrain-malaysia|17-singapore|18-united-states|19-mexico|20-sao-paulo|21-las-vegas|22-qatar)\/index\.m3u8(?:\?.*)?$'
+      name: f1-highlights-8-master
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_highlights_8_zh\/(?:01-australia|02-china|03-japan|04-miami|05-canada|06-monaco|07-barcelona-catalunya|08-austria|09-great-britain|10-belgium|11-hungary)\/index\.m3u8(?:\?.*)?$'
+      name: f1-highlights-8-playlist-1
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_highlights_8_zh\/(?:01-australia|02-china|03-japan|04-miami|05-canada|06-monaco|07-barcelona-catalunya|08-austria|09-great-britain|10-belgium|11-hungary)\/(?:slate|seg-\d{3})\.webvtt(?:\?.*)?$'
+      name: f1-highlights-8-vtt-1
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_highlights_8_zh\/(?:12-netherlands|13-italy-monza|14-spain-madrid|15-azerbaijan|16-bahrain-malaysia|17-singapore|18-united-states|19-mexico|20-sao-paulo|21-las-vegas|22-qatar)\/index\.m3u8(?:\?.*)?$'
+      name: f1-highlights-8-playlist-2
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_highlights_8_zh\/(?:12-netherlands|13-italy-monza|14-spain-madrid|15-azerbaijan|16-bahrain-malaysia|17-singapore|18-united-states|19-mexico|20-sao-paulo|21-las-vegas|22-qatar)\/(?:slate|seg-\d{3})\.webvtt(?:\?.*)?$'
+      name: f1-highlights-8-vtt-2
+      type: request
+      require-body: false
+      timeout: 30
 
 script-providers:
   apple-tv-playback-host-workaround:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d006fc760a4fc1fbfee705383c6a6e51e7990e44/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/uts-redirect.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/uts-redirect.js
     interval: 86400
   f1-replay-track-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/35b5421e5efa54ff5d0617bcebec57eed325158a/payloads/stash/runtime/f1/replay_track_master.js
@@ -964,52 +1034,52 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/08afb047c1fd259451cac81920d9d9a6fe7792ce/payloads/stash/f1/previews/2026/19-mexico/vtt.js
     interval: 86400
   f1-australia-isolated-zh:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d006fc760a4fc1fbfee705383c6a6e51e7990e44/payloads/stash/f1/2026/01-australia-isolated.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/2026/01-australia-isolated.js
     interval: 86400
   f1-china-isolated-zh:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d006fc760a4fc1fbfee705383c6a6e51e7990e44/payloads/stash/f1/2026/02-china-isolated.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/2026/02-china-isolated.js
     interval: 86400
   f1-japan-isolated-zh:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d006fc760a4fc1fbfee705383c6a6e51e7990e44/payloads/stash/f1/2026/03-japan-isolated.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/2026/03-japan-isolated.js
     interval: 86400
   f1-miami-isolated-zh:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d006fc760a4fc1fbfee705383c6a6e51e7990e44/payloads/stash/f1/2026/04-miami-isolated.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/2026/04-miami-isolated.js
     interval: 86400
   f1-canada-isolated-zh:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d006fc760a4fc1fbfee705383c6a6e51e7990e44/payloads/stash/f1/2026/05-canada-isolated.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/2026/05-canada-isolated.js
     interval: 86400
   f1-monaco-isolated-zh:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d006fc760a4fc1fbfee705383c6a6e51e7990e44/payloads/stash/f1/2026/06-monaco-isolated.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/2026/06-monaco-isolated.js
     interval: 86400
   f1-barcelona-catalunya-isolated-zh:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d006fc760a4fc1fbfee705383c6a6e51e7990e44/payloads/stash/f1/2026/07-barcelona-catalunya-isolated.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/2026/07-barcelona-catalunya-isolated.js
     interval: 86400
   f1-austria-isolated-zh:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d006fc760a4fc1fbfee705383c6a6e51e7990e44/payloads/stash/f1/2026/08-austria-isolated.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/2026/08-austria-isolated.js
     interval: 86400
   f1-great-britain-isolated-zh:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d006fc760a4fc1fbfee705383c6a6e51e7990e44/payloads/stash/f1/2026/09-great-britain-isolated.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/2026/09-great-britain-isolated.js
     interval: 86400
   f1-belgium-isolated-zh:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d006fc760a4fc1fbfee705383c6a6e51e7990e44/payloads/stash/f1/2026/10-belgium-isolated.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/2026/10-belgium-isolated.js
     interval: 86400
   f1-hungary-isolated-zh:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d006fc760a4fc1fbfee705383c6a6e51e7990e44/payloads/stash/f1/2026/11-hungary-isolated.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/2026/11-hungary-isolated.js
     interval: 86400
   f1-netherlands-isolated-zh:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d006fc760a4fc1fbfee705383c6a6e51e7990e44/payloads/stash/f1/2026/12-netherlands-isolated.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/2026/12-netherlands-isolated.js
     interval: 86400
   f1-spain-isolated-zh:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d006fc760a4fc1fbfee705383c6a6e51e7990e44/payloads/stash/f1/2026/13-spain-isolated.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/2026/13-spain-isolated.js
     interval: 86400
   f1-azerbaijan-isolated-zh:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d006fc760a4fc1fbfee705383c6a6e51e7990e44/payloads/stash/f1/2026/15-azerbaijan-isolated.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/2026/15-azerbaijan-isolated.js
     interval: 86400
   f1-bahrain-malaysia-isolated-zh:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d006fc760a4fc1fbfee705383c6a6e51e7990e44/payloads/stash/f1/2026/16-bahrain-malaysia-isolated.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/2026/16-bahrain-malaysia-isolated.js
     interval: 86400
   f1-singapore-isolated-zh:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d006fc760a4fc1fbfee705383c6a6e51e7990e44/payloads/stash/f1/2026/17-singapore-isolated.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/2026/17-singapore-isolated.js
     interval: 86400
   f1-replay-us-formal-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/35b5421e5efa54ff5d0617bcebec57eed325158a/payloads/stash/runtime/f1/replay_track_master.js
@@ -1018,7 +1088,7 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/35b5421e5efa54ff5d0617bcebec57eed325158a/payloads/stash/runtime/f1/replay_track_playlist.js
     interval: 86400
   f1-replay-us-formal-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d006fc760a4fc1fbfee705383c6a6e51e7990e44/payloads/stash/f1/2026/18-united-states-isolated.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/2026/18-united-states-isolated.js
     interval: 86400
   F1.Preview.SP.Master.request:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/63c5b25275144f3a3701add3c830c18882ffd4c2/payloads/stash/f1/previews/2026/20-sao-paulo/master.js
@@ -1036,7 +1106,7 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/35b5421e5efa54ff5d0617bcebec57eed325158a/payloads/stash/runtime/f1/replay_track_playlist.js
     interval: 86400
   f1-replay-mx-formal-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d006fc760a4fc1fbfee705383c6a6e51e7990e44/payloads/stash/f1/2026/19-mexico-isolated.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/2026/19-mexico-isolated.js
     interval: 86400
   f1-replay-sp-formal-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/35b5421e5efa54ff5d0617bcebec57eed325158a/payloads/stash/runtime/f1/replay_track_master.js
@@ -1045,7 +1115,7 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/35b5421e5efa54ff5d0617bcebec57eed325158a/payloads/stash/runtime/f1/replay_track_playlist.js
     interval: 86400
   f1-replay-sp-formal-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d006fc760a4fc1fbfee705383c6a6e51e7990e44/payloads/stash/f1/2026/20-sao-paulo-isolated.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/2026/20-sao-paulo-isolated.js
     interval: 86400
   F1.Preview.LV.Master.request:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/35b5421e5efa54ff5d0617bcebec57eed325158a/payloads/stash/f1/previews/2026/21-las-vegas/master.js
@@ -1063,7 +1133,7 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/ee8a7c75813f724fd87d42692964c19f6eb9afd8/payloads/stash/f1/previews/2026/22-qatar/playlist.js
     interval: 86400
   F1.Preview.QA.VTT.request:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d006fc760a4fc1fbfee705383c6a6e51e7990e44/payloads/stash/f1/previews/2026/22-qatar/vtt.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/previews/2026/22-qatar/vtt.js
     interval: 86400
   f1-replay-italy-monza-formal-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d006fc760a4fc1fbfee705383c6a6e51e7990e44/payloads/stash/runtime/f1/13-italy-monza-master.js
@@ -1072,5 +1142,47 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d006fc760a4fc1fbfee705383c6a6e51e7990e44/payloads/stash/runtime/f1/13-italy-monza-playlist.js
     interval: 86400
   f1-replay-italy-monza-formal-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d006fc760a4fc1fbfee705383c6a6e51e7990e44/payloads/stash/f1/2026/13-italy-monza-isolated.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/2026/13-italy-monza-isolated.js
+    interval: 86400
+  f1-race-in-30-master:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/highlights/2026/race-in-30/master.js
+    interval: 86400
+  f1-race-in-30-playlist-1:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/highlights/2026/race-in-30/track-1.js
+    interval: 86400
+  f1-race-in-30-vtt-1:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/highlights/2026/race-in-30/track-1.js
+    interval: 86400
+  f1-race-in-30-playlist-2:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/highlights/2026/race-in-30/track-2.js
+    interval: 86400
+  f1-race-in-30-vtt-2:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/highlights/2026/race-in-30/track-2.js
+    interval: 86400
+  f1-race-in-30-playlist-3:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/highlights/2026/race-in-30/track-3.js
+    interval: 86400
+  f1-race-in-30-vtt-3:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/highlights/2026/race-in-30/track-3.js
+    interval: 86400
+  f1-race-in-30-playlist-4:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/highlights/2026/race-in-30/track-4.js
+    interval: 86400
+  f1-race-in-30-vtt-4:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/highlights/2026/race-in-30/track-4.js
+    interval: 86400
+  f1-highlights-8-master:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/highlights/2026/highlights-8/master.js
+    interval: 86400
+  f1-highlights-8-playlist-1:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/highlights/2026/highlights-8/track-1.js
+    interval: 86400
+  f1-highlights-8-vtt-1:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/highlights/2026/highlights-8/track-1.js
+    interval: 86400
+  f1-highlights-8-playlist-2:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/highlights/2026/highlights-8/track-2.js
+    interval: 86400
+  f1-highlights-8-vtt-2:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/highlights/2026/highlights-8/track-2.js
     interval: 86400
