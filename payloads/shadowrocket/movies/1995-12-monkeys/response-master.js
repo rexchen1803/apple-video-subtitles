@@ -13,7 +13,7 @@ if (!target || !body.startsWith("#EXTM3U")) {
   const lines = body.split(/\r?\n/);
   const media = lines.map((line, index) => ({ line, index })).filter(({ line }) => line.startsWith("#EXT-X-MEDIA:") && /TYPE=SUBTITLES/.test(line));
   const ordinary = media.filter(({ line }) => !/FORCED=YES/.test(line) && /URI=/.test(line) && !/LANGUAGE="zh-Hans"/.test(line));
-  const spanish = ordinary.filter(({ line }) => /LANGUAGE="es-419"/.test(line));
+  const spanish = ordinary.filter(({ line }) => /LANGUAGE="en"/.test(line));
   const pathways = spanish.map(({ line }) => line.match(/PATHWAY-ID="([^"]+)"/)?.[1]).filter(Boolean);
   if (!spanish.length || (pathways.length > 0 && new Set(pathways).size !== pathways.length)) {
     $done({});

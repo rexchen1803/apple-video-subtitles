@@ -59,7 +59,7 @@ function fail(status, message) {
 
 const movieAssetId = "6822052354";
 const movieSlug = "1995-12-monkeys";
-const preferredBaseLanguage = "es-419";
+const preferredBaseLanguage = "en";
 const stableRenditionId = movieSlug + "-zh-hans-nov1103-af0ce1150f0c";
 const playlistBridgeBase = "https://hls-amt.itunes.apple.com/__apple_movie_zh/" + movieSlug + "/index.m3u8?rev=nov1103-af0ce1150f0c&src=";
 

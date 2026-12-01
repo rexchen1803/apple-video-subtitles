@@ -38,7 +38,7 @@ function isAllowedNativeDonorUrl(value) {
     const url = new URL(String(value || ""));
     if (url.protocol !== "https:" || url.username || url.password || url.port || ["vod-ak-aoc.tv.apple.com","vod-ap-aoc.tv.apple.com","vod-fa-aoc.tv.apple.com"].indexOf(url.hostname.toLowerCase()) < 0) return false;
     const filename = decodeURIComponent(url.pathname.split("/").pop() || "");
-    return ["P1523461347_A6822052354_es-419_subtitles_V1-.webvtt","P1523461347_A6822052354_es-419_subtitles_V2-.webvtt"].indexOf(filename) >= 0;
+    return ["P1523461347_A6822052354_en_subtitles_V1-.webvtt","P1523461347_A6822052354_en_subtitles_V2-.webvtt"].indexOf(filename) >= 0;
   } catch (_) {
     return false;
   }
@@ -79,7 +79,7 @@ if (queryValue($request.url, "rev") !== "nov1103-af0ce1150f0c" || !/^https:\/\/p
       fail(502, "Unexpected subtitle playlist shape");
       return;
     }
-    const featureRangeBytesByFilename = {"P1523461347_A6822052354_es-419_subtitles_V1-.webvtt":195054,"P1523461347_A6822052354_es-419_subtitles_V2-.webvtt":198992};
+    const featureRangeBytesByFilename = {"P1523461347_A6822052354_en_subtitles_V1-.webvtt":231870,"P1523461347_A6822052354_en_subtitles_V2-.webvtt":237115};
     const featureUrl = candidates[0];
     const featureFilename = decodeURIComponent(new URL(featureUrl).pathname.split("/").pop() || "");
     const expectedFeatureRangeBytes = featureRangeBytesByFilename[featureFilename];
