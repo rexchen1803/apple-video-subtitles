@@ -59,7 +59,7 @@ function fail(status, message) {
 
 const movieAssetId = "6820740030";
 const movieSlug = "1988-big";
-const preferredBaseLanguage = "es-419";
+const preferredBaseLanguage = "en";
 const stableRenditionId = movieSlug + "-zh-hans-nov1103-7376a389d1f6";
 const playlistBridgeBase = "https://hls-amt.itunes.apple.com/__apple_movie_zh/" + movieSlug + "/index.m3u8?rev=nov1103-7376a389d1f6&src=";
 

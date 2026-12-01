@@ -59,7 +59,7 @@ function fail(status, message) {
 
 const movieAssetId = "6822101531";
 const movieSlug = "1989-dead-poets-society";
-const preferredBaseLanguage = "es-419";
+const preferredBaseLanguage = "en";
 const stableRenditionId = movieSlug + "-zh-hans-nov1103-74a882e2b88d";
 const playlistBridgeBase = "https://hls-amt.itunes.apple.com/__apple_movie_zh/" + movieSlug + "/index.m3u8?rev=nov1103-74a882e2b88d&src=";
 
