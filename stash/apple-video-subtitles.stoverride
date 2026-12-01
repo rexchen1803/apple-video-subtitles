@@ -1,5 +1,5 @@
 name: Apple TV 中文字幕
-desc: v261201b；Apple TV F1 和影视中文字幕，使用需开启 MitM 并安装、信任证书；GitHub：rexchen1803
+desc: v261202a；Apple TV F1 和影视中文字幕，使用需开启 MitM 并安装、信任证书；GitHub：rexchen1803
 
 http:
   mitm:
@@ -32,21 +32,6 @@ http:
       type: request
       require-body: false
       timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/1993-dave\/index\.m3u8\?rev=nov1103-e0c60e7390f7&src=.+$'
-      name: movie-1993-dave-master
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/1993-dave\/index\.m3u8\?rev=nov1103-e0c60e7390f7&src=.+$'
-      name: movie-1993-dave-playlist
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/1993-dave\/full\.webvtt\?rev=nov1103-e0c60e7390f7&src=.+$'
-      name: movie-1993-dave-vtt
-      type: request
-      require-body: false
-      timeout: 30
     - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/2014-interstellar\/index\.m3u8\?rev=nov1103-6fc55b7e640e&src=.+$'
       name: movie-2014-interstellar-master
       type: request
@@ -62,36 +47,6 @@ http:
       type: request
       require-body: false
       timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/1994-pulp-fiction\/index\.m3u8\?rev=nov1103-8fd5be969c2b&src=.+$'
-      name: movie-1994-pulp-fiction-master
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/1994-pulp-fiction\/index\.m3u8\?rev=nov1103-8fd5be969c2b&src=.+$'
-      name: movie-1994-pulp-fiction-playlist
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/1994-pulp-fiction\/full\.webvtt\?rev=nov1103-8fd5be969c2b&src=.+$'
-      name: movie-1994-pulp-fiction-vtt
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/1994-forrest-gump\/index\.m3u8\?rev=nov1103-f8230d9bb2f5&src=.+$'
-      name: movie-1994-forrest-gump-master
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/1994-forrest-gump\/index\.m3u8\?rev=nov1103-f8230d9bb2f5&src=.+$'
-      name: movie-1994-forrest-gump-playlist
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/1994-forrest-gump\/full\.webvtt\?rev=nov1103-f8230d9bb2f5&src=.+$'
-      name: movie-1994-forrest-gump-vtt
-      type: request
-      require-body: false
-      timeout: 30
     - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/2016-the-nice-guys\/index\.m3u8\?rev=nov1103-88e1f9dbab3b&src=.+$'
       name: movie-2016-the-nice-guys-master
       type: request
@@ -104,66 +59,6 @@ http:
       timeout: 30
     - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2016-the-nice-guys\/full\.webvtt\?rev=nov1103-88e1f9dbab3b&src=.+$'
       name: movie-2016-the-nice-guys-vtt
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/2002-minority-report\/index\.m3u8\?rev=nov1103-69640299476e&src=.+$'
-      name: movie-2002-minority-report-master
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2002-minority-report\/index\.m3u8\?rev=nov1103-69640299476e&src=.+$'
-      name: movie-2002-minority-report-playlist
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2002-minority-report\/full\.webvtt\?rev=nov1103-69640299476e&src=.+$'
-      name: movie-2002-minority-report-vtt
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/1995-bad-boys\/index\.m3u8\?rev=nov1103-6ef1d79f94db&src=.+$'
-      name: movie-1995-bad-boys-master
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/1995-bad-boys\/index\.m3u8\?rev=nov1103-6ef1d79f94db&src=.+$'
-      name: movie-1995-bad-boys-playlist
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/1995-bad-boys\/full\.webvtt\?rev=nov1103-6ef1d79f94db&src=.+$'
-      name: movie-1995-bad-boys-vtt
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/2013-prisoners\/index\.m3u8\?rev=nov1103-6daa17ad6475&src=.+$'
-      name: movie-2013-prisoners-master
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2013-prisoners\/index\.m3u8\?rev=nov1103-6daa17ad6475&src=.+$'
-      name: movie-2013-prisoners-playlist
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2013-prisoners\/full\.webvtt\?rev=nov1103-6daa17ad6475&src=.+$'
-      name: movie-2013-prisoners-vtt
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/2008-rachel-getting-married\/index\.m3u8\?rev=nov1103-cedd5982069e&src=.+$'
-      name: movie-2008-rachel-getting-married-master
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2008-rachel-getting-married\/index\.m3u8\?rev=nov1103-cedd5982069e&src=.+$'
-      name: movie-2008-rachel-getting-married-playlist
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2008-rachel-getting-married\/full\.webvtt\?rev=nov1103-cedd5982069e&src=.+$'
-      name: movie-2008-rachel-getting-married-vtt
       type: request
       require-body: false
       timeout: 30
@@ -197,36 +92,6 @@ http:
       type: request
       require-body: false
       timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/2006-talladega-nights\/index\.m3u8\?rev=nov1103-2bcdd526499b&src=.+$'
-      name: movie-2006-talladega-nights-master
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2006-talladega-nights\/index\.m3u8\?rev=nov1103-2bcdd526499b&src=.+$'
-      name: movie-2006-talladega-nights-playlist
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2006-talladega-nights\/full\.webvtt\?rev=nov1103-2bcdd526499b&src=.+$'
-      name: movie-2006-talladega-nights-vtt
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/2009-julie-and-julia\/index\.m3u8\?rev=nov1103-4727ffd19d96&src=.+$'
-      name: movie-2009-julie-and-julia-master
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2009-julie-and-julia\/index\.m3u8\?rev=nov1103-4727ffd19d96&src=.+$'
-      name: movie-2009-julie-and-julia-playlist
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2009-julie-and-julia\/full\.webvtt\?rev=nov1103-4727ffd19d96&src=.+$'
-      name: movie-2009-julie-and-julia-vtt
-      type: request
-      require-body: false
-      timeout: 30
     - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/1988-big\/index\.m3u8\?rev=nov1103-7376a389d1f6&src=.+$'
       name: movie-1988-big-master
       type: request
@@ -239,66 +104,6 @@ http:
       timeout: 30
     - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/1988-big\/full\.webvtt\?rev=nov1103-7376a389d1f6&src=.+$'
       name: movie-1988-big-vtt
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/1995-clueless\/index\.m3u8\?rev=nov1103-0b7da4b5ad97&src=.+$'
-      name: movie-1995-clueless-master
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/1995-clueless\/index\.m3u8\?rev=nov1103-0b7da4b5ad97&src=.+$'
-      name: movie-1995-clueless-playlist
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/1995-clueless\/full\.webvtt\?rev=nov1103-0b7da4b5ad97&src=.+$'
-      name: movie-1995-clueless-vtt
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/2004-anchorman\/index\.m3u8\?rev=nov1103-a1bc6bcda5e8&src=.+$'
-      name: movie-2004-anchorman-master
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2004-anchorman\/index\.m3u8\?rev=nov1103-a1bc6bcda5e8&src=.+$'
-      name: movie-2004-anchorman-playlist
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2004-anchorman\/full\.webvtt\?rev=nov1103-a1bc6bcda5e8&src=.+$'
-      name: movie-2004-anchorman-vtt
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/2010-eat-pray-love\/index\.m3u8\?rev=nov1103-0a760bc619f6&src=.+$'
-      name: movie-2010-eat-pray-love-master
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2010-eat-pray-love\/index\.m3u8\?rev=nov1103-0a760bc619f6&src=.+$'
-      name: movie-2010-eat-pray-love-playlist
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2010-eat-pray-love\/full\.webvtt\?rev=nov1103-0a760bc619f6&src=.+$'
-      name: movie-2010-eat-pray-love-vtt
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/2008-body-of-lies\/index\.m3u8\?rev=nov1103-2e1ab7dbca31&src=.+$'
-      name: movie-2008-body-of-lies-master
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2008-body-of-lies\/index\.m3u8\?rev=nov1103-2e1ab7dbca31&src=.+$'
-      name: movie-2008-body-of-lies-playlist
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2008-body-of-lies\/full\.webvtt\?rev=nov1103-2e1ab7dbca31&src=.+$'
-      name: movie-2008-body-of-lies-vtt
       type: request
       require-body: false
       timeout: 30
@@ -443,42 +248,6 @@ http:
       require-body: false
       timeout: 30
 
-    - match: '^https:\/\/play(?:-edge)?(?:-cdn)?\.itunes\.apple\.com\/WebObjects\/MZPlayLocal\.woa\/hls\/subscription\/playlist\.m3u8\?(?=[^#]*(?:mainAssetAdamId=6793693246|a=[^#]*6793693246))[^#]*$'
-      name: movie-arrival-manifest
-      type: response
-      require-body: true
-      timeout: 30
-      max-size: 2097152
-    - match: '^https:\/\/play(?:-edge)?(?:-cdn)?\.itunes\.apple\.com\/WebObjects\/MZPlayLocal\.woa\/hls\/subscription\/stream\/playlist\.m3u8\?(?=[^#]*(?:mainAssetAdamId=6793693246|a=[^#]*6793693246))(?=[^#]*arrivalzh=1)[^#]*$'
-      name: movie-arrival-playlist
-      type: response
-      require-body: true
-      timeout: 30
-      max-size: 2097152
-    - match: '^https:\/\/vod-(?:ap|fa|ak)-aoc\.tv\.apple\.com\/itunes-assets\/(?:[^\/]+\/)+P1467244084_A6793693246_es-419_subtitles_V2-\.webvtt\?(?=[^#]*arrivalzh=1)[^#]*$'
-      name: movie-arrival-vtt
-      type: response
-      require-body: true
-      timeout: 30
-      max-size: 2097152
-    - match: '^https:\/\/play(?:-edge)?(?:-cdn)?\.itunes\.apple\.com\/WebObjects\/MZPlayLocal\.woa\/hls\/subscription\/playlist\.m3u8\?(?=[^#]*(?:mainAssetAdamId=6804923769|a=[^#]*6804923769))[^#]*$'
-      name: movie-master-and-commander-manifest
-      type: response
-      require-body: true
-      timeout: 30
-      max-size: 2097152
-    - match: '^https:\/\/play(?:-edge)?(?:-cdn)?\.itunes\.apple\.com\/WebObjects\/MZPlayLocal\.woa\/hls\/subscription\/stream\/playlist\.m3u8\?(?=[^#]*(?:mainAssetAdamId=6804923769|a=[^#]*6804923769))(?=[^#]*m1504zhp1=1)[^#]*$'
-      name: movie-master-and-commander-playlist
-      type: response
-      require-body: true
-      timeout: 30
-      max-size: 2097152
-    - match: '^https:\/\/vod-(?:ap|fa|ak)-aoc\.tv\.apple\.com\/itunes-assets\/(?:[^\/]+\/)+[^\/?#]*_A6804923769_[^\/?#]*\.webvtt\?(?=[^#]*m1504zhp1=1)[^#]*$'
-      name: movie-master-and-commander-vtt
-      type: response
-      require-body: true
-      timeout: 30
-      max-size: 2097152
     - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_mx_live_preview\/master\.m3u8(?:\?.*)?$'
       name: f1-preview-mx-master
       type: request
@@ -749,10 +518,220 @@ http:
       type: request
       require-body: false
       timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/1984-the-karate-kid\/index\.m3u8\?rev=movie1202-6c29f3baa325&src=.+$'
+      name: movie-1984-the-karate-kid-master
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/1984-the-karate-kid\/index\.m3u8\?rev=movie1202-6c29f3baa325&src=.+$'
+      name: movie-1984-the-karate-kid-playlist
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/1984-the-karate-kid\/full\.webvtt\?rev=movie1202-6c29f3baa325&src=.+$'
+      name: movie-1984-the-karate-kid-vtt
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/2010-shutter-island\/index\.m3u8\?rev=movie1202-93575779b848&src=.+$'
+      name: movie-2010-shutter-island-master
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2010-shutter-island\/index\.m3u8\?rev=movie1202-93575779b848&src=.+$'
+      name: movie-2010-shutter-island-playlist
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2010-shutter-island\/full\.webvtt\?rev=movie1202-93575779b848&src=.+$'
+      name: movie-2010-shutter-island-vtt
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/2016-passengers\/index\.m3u8\?rev=movie1202-d9ac0feb47cc&src=.+$'
+      name: movie-2016-passengers-master
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2016-passengers\/index\.m3u8\?rev=movie1202-d9ac0feb47cc&src=.+$'
+      name: movie-2016-passengers-playlist
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2016-passengers\/full\.webvtt\?rev=movie1202-d9ac0feb47cc&src=.+$'
+      name: movie-2016-passengers-vtt
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/2008-pineapple-express\/index\.m3u8\?rev=movie1202-004bf2b962c6&src=.+$'
+      name: movie-2008-pineapple-express-master
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2008-pineapple-express\/index\.m3u8\?rev=movie1202-004bf2b962c6&src=.+$'
+      name: movie-2008-pineapple-express-playlist
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2008-pineapple-express\/full\.webvtt\?rev=movie1202-004bf2b962c6&src=.+$'
+      name: movie-2008-pineapple-express-vtt
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/1997-contact\/index\.m3u8\?rev=movie1202-16d235c2da94&src=.+$'
+      name: movie-1997-contact-master
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/1997-contact\/index\.m3u8\?rev=movie1202-16d235c2da94&src=.+$'
+      name: movie-1997-contact-playlist
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/1997-contact\/full\.webvtt\?rev=movie1202-16d235c2da94&src=.+$'
+      name: movie-1997-contact-vtt
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/2013-the-great-gatsby\/index\.m3u8\?rev=movie1202-17ba3e0f38f1&src=.+$'
+      name: movie-2013-the-great-gatsby-master
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2013-the-great-gatsby\/index\.m3u8\?rev=movie1202-17ba3e0f38f1&src=.+$'
+      name: movie-2013-the-great-gatsby-playlist
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2013-the-great-gatsby\/full\.webvtt\?rev=movie1202-17ba3e0f38f1&src=.+$'
+      name: movie-2013-the-great-gatsby-vtt
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/2003-the-last-samurai\/index\.m3u8\?rev=movie1202-a91d949ef704&src=.+$'
+      name: movie-2003-the-last-samurai-master
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2003-the-last-samurai\/index\.m3u8\?rev=movie1202-a91d949ef704&src=.+$'
+      name: movie-2003-the-last-samurai-playlist
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2003-the-last-samurai\/full\.webvtt\?rev=movie1202-a91d949ef704&src=.+$'
+      name: movie-2003-the-last-samurai-vtt
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/1999-magnolia\/index\.m3u8\?rev=movie1202-535589a0dea1&src=.+$'
+      name: movie-1999-magnolia-master
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/1999-magnolia\/index\.m3u8\?rev=movie1202-535589a0dea1&src=.+$'
+      name: movie-1999-magnolia-playlist
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/1999-magnolia\/full\.webvtt\?rev=movie1202-535589a0dea1&src=.+$'
+      name: movie-1999-magnolia-vtt
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/1997-austin-powers-international-man-of-mystery\/index\.m3u8\?rev=movie1202-e5795e08f661&src=.+$'
+      name: movie-1997-austin-powers-international-man-of-mystery-master
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/1997-austin-powers-international-man-of-mystery\/index\.m3u8\?rev=movie1202-e5795e08f661&src=.+$'
+      name: movie-1997-austin-powers-international-man-of-mystery-playlist
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/1997-austin-powers-international-man-of-mystery\/full\.webvtt\?rev=movie1202-e5795e08f661&src=.+$'
+      name: movie-1997-austin-powers-international-man-of-mystery-vtt
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/1992-a-few-good-men\/index\.m3u8\?rev=movie1202-be505960bec1&src=.+$'
+      name: movie-1992-a-few-good-men-master
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/1992-a-few-good-men\/index\.m3u8\?rev=movie1202-be505960bec1&src=.+$'
+      name: movie-1992-a-few-good-men-playlist
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/1992-a-few-good-men\/full\.webvtt\?rev=movie1202-be505960bec1&src=.+$'
+      name: movie-1992-a-few-good-men-vtt
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/2004-the-notebook\/index\.m3u8\?rev=movie1202-c0fd8fccb443&src=.+$'
+      name: movie-2004-the-notebook-master
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2004-the-notebook\/index\.m3u8\?rev=movie1202-c0fd8fccb443&src=.+$'
+      name: movie-2004-the-notebook-playlist
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2004-the-notebook\/full\.webvtt\?rev=movie1202-c0fd8fccb443&src=.+$'
+      name: movie-2004-the-notebook-vtt
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/2012-the-five-year-engagement\/index\.m3u8\?rev=movie1202-c43d76d6bfee&src=.+$'
+      name: movie-2012-the-five-year-engagement-master
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2012-the-five-year-engagement\/index\.m3u8\?rev=movie1202-c43d76d6bfee&src=.+$'
+      name: movie-2012-the-five-year-engagement-playlist
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2012-the-five-year-engagement\/full\.webvtt\?rev=movie1202-c43d76d6bfee&src=.+$'
+      name: movie-2012-the-five-year-engagement-vtt
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/2011-friends-with-benefits\/index\.m3u8\?rev=movie1202-a419c9e4eae9&src=.+$'
+      name: movie-2011-friends-with-benefits-master
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2011-friends-with-benefits\/index\.m3u8\?rev=movie1202-a419c9e4eae9&src=.+$'
+      name: movie-2011-friends-with-benefits-playlist
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2011-friends-with-benefits\/full\.webvtt\?rev=movie1202-a419c9e4eae9&src=.+$'
+      name: movie-2011-friends-with-benefits-vtt
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/1997-titanic\/index\.m3u8\?rev=movie1202-1e8436c6d0d0&src=.+$'
+      name: movie-1997-titanic-master
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/1997-titanic\/index\.m3u8\?rev=movie1202-1e8436c6d0d0&src=.+$'
+      name: movie-1997-titanic-playlist
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/1997-titanic\/full\.webvtt\?rev=movie1202-1e8436c6d0d0&src=.+$'
+      name: movie-1997-titanic-vtt
+      type: request
+      require-body: false
+      timeout: 30
 
 script-providers:
   apple-tv-playback-host-workaround:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/uts-redirect.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/uts-redirect.js
     interval: 86400
   f1-replay-track-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/35b5421e5efa54ff5d0617bcebec57eed325158a/payloads/stash/runtime/f1/replay_track_master.js
@@ -835,41 +814,14 @@ script-providers:
   series-dts-s08e08-vtt:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/9e7aa43bd9e1a4032d4bc780c353f8f4a6ef31bb/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/vtt-dts-s08e08.js
     interval: 86400
-  movie-arrival-manifest:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2016-arrival/inject_arrival_zh_hans_added_track.js
-    interval: 86400
-  movie-arrival-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2016-arrival/rewrite_arrival_added_track_playlist.js
-    interval: 86400
-  movie-arrival-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2016-arrival/serve_arrival_zh_hans_added_track.js
-    interval: 86400
-  movie-master-and-commander-manifest:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/9e7aa43bd9e1a4032d4bc780c353f8f4a6ef31bb/payloads/stash/movies/2003-master-and-commander/inject_master_and_commander_zh_hans_added_track.js
-    interval: 86400
-  movie-master-and-commander-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2003-master-and-commander/rewrite_master_and_commander_added_track_playlist.js
-    interval: 86400
-  movie-master-and-commander-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2003-master-and-commander/serve_master_and_commander_zh_hans_added_track.js
-    interval: 86400
   movie-1995-12-monkeys-master:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/1995-12-monkeys/manifest.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1995-12-monkeys/manifest.js
     interval: 86400
   movie-1995-12-monkeys-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/1995-12-monkeys/playlist.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1995-12-monkeys/playlist.js
     interval: 86400
   movie-1995-12-monkeys-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/1995-12-monkeys/subtitle.js
-    interval: 86400
-  movie-1993-dave-master:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/1993-dave/manifest.js
-    interval: 86400
-  movie-1993-dave-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/1993-dave/playlist.js
-    interval: 86400
-  movie-1993-dave-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/1993-dave/subtitle.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1995-12-monkeys/subtitle.js
     interval: 86400
   movie-2014-interstellar-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2014-interstellar/manifest-current.js
@@ -880,24 +832,6 @@ script-providers:
   movie-2014-interstellar-vtt:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2014-interstellar/subtitle-current.js
     interval: 86400
-  movie-1994-pulp-fiction-master:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/1994-pulp-fiction/manifest.js
-    interval: 86400
-  movie-1994-pulp-fiction-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/1994-pulp-fiction/playlist.js
-    interval: 86400
-  movie-1994-pulp-fiction-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/1994-pulp-fiction/subtitle.js
-    interval: 86400
-  movie-1994-forrest-gump-master:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/1994-forrest-gump/manifest.js
-    interval: 86400
-  movie-1994-forrest-gump-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/1994-forrest-gump/playlist.js
-    interval: 86400
-  movie-1994-forrest-gump-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/1994-forrest-gump/subtitle.js
-    interval: 86400
   movie-2016-the-nice-guys-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2016-the-nice-guys/manifest.js
     interval: 86400
@@ -907,50 +841,14 @@ script-providers:
   movie-2016-the-nice-guys-vtt:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2016-the-nice-guys/subtitle.js
     interval: 86400
-  movie-2002-minority-report-master:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2002-minority-report/manifest.js
-    interval: 86400
-  movie-2002-minority-report-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/5082a8bc97ed4a65475ef6f2052b752b965dca1a/payloads/stash/movies/2002-minority-report/playlist.js
-    interval: 86400
-  movie-2002-minority-report-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/5082a8bc97ed4a65475ef6f2052b752b965dca1a/payloads/stash/movies/2002-minority-report/subtitle.js
-    interval: 86400
-  movie-1995-bad-boys-master:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/1995-bad-boys/manifest.js
-    interval: 86400
-  movie-1995-bad-boys-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/1995-bad-boys/playlist.js
-    interval: 86400
-  movie-1995-bad-boys-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/1995-bad-boys/subtitle.js
-    interval: 86400
-  movie-2013-prisoners-master:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2013-prisoners/manifest.js
-    interval: 86400
-  movie-2013-prisoners-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2013-prisoners/playlist.js
-    interval: 86400
-  movie-2013-prisoners-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2013-prisoners/subtitle.js
-    interval: 86400
-  movie-2008-rachel-getting-married-master:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2008-rachel-getting-married/manifest.js
-    interval: 86400
-  movie-2008-rachel-getting-married-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2008-rachel-getting-married/playlist.js
-    interval: 86400
-  movie-2008-rachel-getting-married-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2008-rachel-getting-married/subtitle.js
-    interval: 86400
   movie-1989-dead-poets-society-master:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/1989-dead-poets-society/manifest.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1989-dead-poets-society/manifest.js
     interval: 86400
   movie-1989-dead-poets-society-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/1989-dead-poets-society/playlist.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1989-dead-poets-society/playlist.js
     interval: 86400
   movie-1989-dead-poets-society-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/1989-dead-poets-society/subtitle.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1989-dead-poets-society/subtitle.js
     interval: 86400
   movie-2008-get-smart-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2008-get-smart/manifest.js
@@ -961,68 +859,14 @@ script-providers:
   movie-2008-get-smart-vtt:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2008-get-smart/subtitle.js
     interval: 86400
-  movie-2006-talladega-nights-master:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2006-talladega-nights/manifest.js
-    interval: 86400
-  movie-2006-talladega-nights-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2006-talladega-nights/playlist.js
-    interval: 86400
-  movie-2006-talladega-nights-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2006-talladega-nights/subtitle.js
-    interval: 86400
-  movie-2009-julie-and-julia-master:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2009-julie-and-julia/manifest.js
-    interval: 86400
-  movie-2009-julie-and-julia-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2009-julie-and-julia/playlist.js
-    interval: 86400
-  movie-2009-julie-and-julia-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2009-julie-and-julia/subtitle.js
-    interval: 86400
   movie-1988-big-master:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/1988-big/manifest.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1988-big/manifest.js
     interval: 86400
   movie-1988-big-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/1988-big/playlist.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1988-big/playlist.js
     interval: 86400
   movie-1988-big-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/1988-big/subtitle.js
-    interval: 86400
-  movie-1995-clueless-master:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/1995-clueless/manifest.js
-    interval: 86400
-  movie-1995-clueless-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/1995-clueless/playlist.js
-    interval: 86400
-  movie-1995-clueless-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/1995-clueless/subtitle.js
-    interval: 86400
-  movie-2004-anchorman-master:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2004-anchorman/manifest.js
-    interval: 86400
-  movie-2004-anchorman-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2004-anchorman/playlist.js
-    interval: 86400
-  movie-2004-anchorman-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2004-anchorman/subtitle.js
-    interval: 86400
-  movie-2010-eat-pray-love-master:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2010-eat-pray-love/manifest.js
-    interval: 86400
-  movie-2010-eat-pray-love-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2010-eat-pray-love/playlist.js
-    interval: 86400
-  movie-2010-eat-pray-love-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2010-eat-pray-love/subtitle.js
-    interval: 86400
-  movie-2008-body-of-lies-master:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2008-body-of-lies/manifest.js
-    interval: 86400
-  movie-2008-body-of-lies-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2008-body-of-lies/playlist.js
-    interval: 86400
-  movie-2008-body-of-lies-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2008-body-of-lies/subtitle.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1988-big/subtitle.js
     interval: 86400
   f1-preview-mx-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/08afb047c1fd259451cac81920d9d9a6fe7792ce/payloads/stash/f1/previews/2026/19-mexico/master.js
@@ -1185,4 +1029,130 @@ script-providers:
     interval: 86400
   f1-highlights-8-vtt-2:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/highlights/2026/highlights-8/track-2.js
+    interval: 86400
+  movie-1984-the-karate-kid-master:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1984-the-karate-kid/manifest.js
+    interval: 86400
+  movie-1984-the-karate-kid-playlist:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1984-the-karate-kid/playlist.js
+    interval: 86400
+  movie-1984-the-karate-kid-vtt:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1984-the-karate-kid/subtitle.js
+    interval: 86400
+  movie-2010-shutter-island-master:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2010-shutter-island/manifest.js
+    interval: 86400
+  movie-2010-shutter-island-playlist:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2010-shutter-island/playlist.js
+    interval: 86400
+  movie-2010-shutter-island-vtt:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2010-shutter-island/subtitle.js
+    interval: 86400
+  movie-2016-passengers-master:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2016-passengers/manifest.js
+    interval: 86400
+  movie-2016-passengers-playlist:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2016-passengers/playlist.js
+    interval: 86400
+  movie-2016-passengers-vtt:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2016-passengers/subtitle.js
+    interval: 86400
+  movie-2008-pineapple-express-master:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2008-pineapple-express/manifest.js
+    interval: 86400
+  movie-2008-pineapple-express-playlist:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2008-pineapple-express/playlist.js
+    interval: 86400
+  movie-2008-pineapple-express-vtt:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2008-pineapple-express/subtitle.js
+    interval: 86400
+  movie-1997-contact-master:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1997-contact/manifest.js
+    interval: 86400
+  movie-1997-contact-playlist:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1997-contact/playlist.js
+    interval: 86400
+  movie-1997-contact-vtt:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1997-contact/subtitle.js
+    interval: 86400
+  movie-2013-the-great-gatsby-master:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2013-the-great-gatsby/manifest.js
+    interval: 86400
+  movie-2013-the-great-gatsby-playlist:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2013-the-great-gatsby/playlist.js
+    interval: 86400
+  movie-2013-the-great-gatsby-vtt:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2013-the-great-gatsby/subtitle.js
+    interval: 86400
+  movie-2003-the-last-samurai-master:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2003-the-last-samurai/manifest.js
+    interval: 86400
+  movie-2003-the-last-samurai-playlist:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2003-the-last-samurai/playlist.js
+    interval: 86400
+  movie-2003-the-last-samurai-vtt:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2003-the-last-samurai/subtitle.js
+    interval: 86400
+  movie-1999-magnolia-master:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1999-magnolia/manifest.js
+    interval: 86400
+  movie-1999-magnolia-playlist:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1999-magnolia/playlist.js
+    interval: 86400
+  movie-1999-magnolia-vtt:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1999-magnolia/subtitle.js
+    interval: 86400
+  movie-1997-austin-powers-international-man-of-mystery-master:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1997-austin-powers-international-man-of-mystery/manifest.js
+    interval: 86400
+  movie-1997-austin-powers-international-man-of-mystery-playlist:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1997-austin-powers-international-man-of-mystery/playlist.js
+    interval: 86400
+  movie-1997-austin-powers-international-man-of-mystery-vtt:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1997-austin-powers-international-man-of-mystery/subtitle.js
+    interval: 86400
+  movie-1992-a-few-good-men-master:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1992-a-few-good-men/manifest.js
+    interval: 86400
+  movie-1992-a-few-good-men-playlist:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1992-a-few-good-men/playlist.js
+    interval: 86400
+  movie-1992-a-few-good-men-vtt:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1992-a-few-good-men/subtitle.js
+    interval: 86400
+  movie-2004-the-notebook-master:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2004-the-notebook/manifest.js
+    interval: 86400
+  movie-2004-the-notebook-playlist:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2004-the-notebook/playlist.js
+    interval: 86400
+  movie-2004-the-notebook-vtt:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2004-the-notebook/subtitle.js
+    interval: 86400
+  movie-2012-the-five-year-engagement-master:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2012-the-five-year-engagement/manifest.js
+    interval: 86400
+  movie-2012-the-five-year-engagement-playlist:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2012-the-five-year-engagement/playlist.js
+    interval: 86400
+  movie-2012-the-five-year-engagement-vtt:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2012-the-five-year-engagement/subtitle.js
+    interval: 86400
+  movie-2011-friends-with-benefits-master:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2011-friends-with-benefits/manifest.js
+    interval: 86400
+  movie-2011-friends-with-benefits-playlist:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2011-friends-with-benefits/playlist.js
+    interval: 86400
+  movie-2011-friends-with-benefits-vtt:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2011-friends-with-benefits/subtitle.js
+    interval: 86400
+  movie-1997-titanic-master:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1997-titanic/manifest.js
+    interval: 86400
+  movie-1997-titanic-playlist:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1997-titanic/playlist.js
+    interval: 86400
+  movie-1997-titanic-vtt:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1997-titanic/subtitle.js
     interval: 86400
