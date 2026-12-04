@@ -1,5 +1,5 @@
 name: Apple TV 中文字幕
-desc: v261203a；Apple TV F1 和影视中文字幕，使用需开启 MitM 并安装、信任证书；GitHub：rexchen1803
+desc: v261204a；Apple TV F1 和影视中文字幕，使用需开启 MitM 并安装、信任证书；GitHub：rexchen1803
 
 http:
   mitm:
@@ -791,7 +791,7 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1995-12-monkeys/playlist.js
     interval: 86400
   movie-1995-12-monkeys-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/986a7606a389d93fb911b6eea8df6de85fe362f3/payloads/stash/movies/1995-12-monkeys/subtitle.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/b8e21f53d31bbb784256c9e3fc5e3345d7866525/payloads/stash/movies/1995-12-monkeys/subtitle.js
     interval: 86400
   movie-2014-interstellar-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2014-interstellar/manifest-current.js
@@ -800,7 +800,7 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2014-interstellar/playlist-current.js
     interval: 86400
   movie-2014-interstellar-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/986a7606a389d93fb911b6eea8df6de85fe362f3/payloads/stash/movies/2014-interstellar/subtitle-current.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/b8e21f53d31bbb784256c9e3fc5e3345d7866525/payloads/stash/movies/2014-interstellar/subtitle-current.js
     interval: 86400
   movie-2016-the-nice-guys-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2016-the-nice-guys/manifest.js
@@ -809,7 +809,7 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2016-the-nice-guys/playlist.js
     interval: 86400
   movie-2016-the-nice-guys-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/986a7606a389d93fb911b6eea8df6de85fe362f3/payloads/stash/movies/2016-the-nice-guys/subtitle.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/b8e21f53d31bbb784256c9e3fc5e3345d7866525/payloads/stash/movies/2016-the-nice-guys/subtitle.js
     interval: 86400
   movie-1989-dead-poets-society-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1989-dead-poets-society/manifest.js
@@ -818,7 +818,7 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1989-dead-poets-society/playlist.js
     interval: 86400
   movie-1989-dead-poets-society-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/986a7606a389d93fb911b6eea8df6de85fe362f3/payloads/stash/movies/1989-dead-poets-society/subtitle.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/b8e21f53d31bbb784256c9e3fc5e3345d7866525/payloads/stash/movies/1989-dead-poets-society/subtitle.js
     interval: 86400
   movie-2008-get-smart-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2008-get-smart/manifest.js
@@ -827,7 +827,7 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2008-get-smart/playlist.js
     interval: 86400
   movie-2008-get-smart-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/986a7606a389d93fb911b6eea8df6de85fe362f3/payloads/stash/movies/2008-get-smart/subtitle.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/b8e21f53d31bbb784256c9e3fc5e3345d7866525/payloads/stash/movies/2008-get-smart/subtitle.js
     interval: 86400
   movie-1988-big-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1988-big/manifest.js
@@ -836,7 +836,7 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1988-big/playlist.js
     interval: 86400
   movie-1988-big-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/986a7606a389d93fb911b6eea8df6de85fe362f3/payloads/stash/movies/1988-big/subtitle.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/b8e21f53d31bbb784256c9e3fc5e3345d7866525/payloads/stash/movies/1988-big/subtitle.js
     interval: 86400
   f1-australia-isolated-zh:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/040f3201d3ef97e721dfb5796660f029f0ed2552/payloads/stash/f1/2026/01-australia-isolated.js
@@ -989,7 +989,7 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1984-the-karate-kid/playlist.js
     interval: 86400
   movie-1984-the-karate-kid-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/986a7606a389d93fb911b6eea8df6de85fe362f3/payloads/stash/movies/1984-the-karate-kid/subtitle.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/b8e21f53d31bbb784256c9e3fc5e3345d7866525/payloads/stash/movies/1984-the-karate-kid/subtitle.js
     interval: 86400
   movie-2010-shutter-island-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2010-shutter-island/manifest.js
@@ -998,7 +998,7 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2010-shutter-island/playlist.js
     interval: 86400
   movie-2010-shutter-island-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/986a7606a389d93fb911b6eea8df6de85fe362f3/payloads/stash/movies/2010-shutter-island/subtitle.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/b8e21f53d31bbb784256c9e3fc5e3345d7866525/payloads/stash/movies/2010-shutter-island/subtitle.js
     interval: 86400
   movie-2016-passengers-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2016-passengers/manifest.js
@@ -1007,7 +1007,7 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2016-passengers/playlist.js
     interval: 86400
   movie-2016-passengers-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/986a7606a389d93fb911b6eea8df6de85fe362f3/payloads/stash/movies/2016-passengers/subtitle.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/b8e21f53d31bbb784256c9e3fc5e3345d7866525/payloads/stash/movies/2016-passengers/subtitle.js
     interval: 86400
   movie-2008-pineapple-express-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2008-pineapple-express/manifest.js
@@ -1016,7 +1016,7 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2008-pineapple-express/playlist.js
     interval: 86400
   movie-2008-pineapple-express-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/986a7606a389d93fb911b6eea8df6de85fe362f3/payloads/stash/movies/2008-pineapple-express/subtitle.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/b8e21f53d31bbb784256c9e3fc5e3345d7866525/payloads/stash/movies/2008-pineapple-express/subtitle.js
     interval: 86400
   movie-1997-contact-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1997-contact/manifest.js
@@ -1025,7 +1025,7 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1997-contact/playlist.js
     interval: 86400
   movie-1997-contact-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/986a7606a389d93fb911b6eea8df6de85fe362f3/payloads/stash/movies/1997-contact/subtitle.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/b8e21f53d31bbb784256c9e3fc5e3345d7866525/payloads/stash/movies/1997-contact/subtitle.js
     interval: 86400
   movie-2013-the-great-gatsby-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2013-the-great-gatsby/manifest.js
@@ -1034,7 +1034,7 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2013-the-great-gatsby/playlist.js
     interval: 86400
   movie-2013-the-great-gatsby-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/986a7606a389d93fb911b6eea8df6de85fe362f3/payloads/stash/movies/2013-the-great-gatsby/subtitle.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/b8e21f53d31bbb784256c9e3fc5e3345d7866525/payloads/stash/movies/2013-the-great-gatsby/subtitle.js
     interval: 86400
   movie-2003-the-last-samurai-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2003-the-last-samurai/manifest.js
@@ -1043,7 +1043,7 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2003-the-last-samurai/playlist.js
     interval: 86400
   movie-2003-the-last-samurai-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/986a7606a389d93fb911b6eea8df6de85fe362f3/payloads/stash/movies/2003-the-last-samurai/subtitle.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/b8e21f53d31bbb784256c9e3fc5e3345d7866525/payloads/stash/movies/2003-the-last-samurai/subtitle.js
     interval: 86400
   movie-1999-magnolia-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1999-magnolia/manifest.js
@@ -1052,7 +1052,7 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1999-magnolia/playlist.js
     interval: 86400
   movie-1999-magnolia-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/986a7606a389d93fb911b6eea8df6de85fe362f3/payloads/stash/movies/1999-magnolia/subtitle.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/b8e21f53d31bbb784256c9e3fc5e3345d7866525/payloads/stash/movies/1999-magnolia/subtitle.js
     interval: 86400
   movie-1997-austin-powers-international-man-of-mystery-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1997-austin-powers-international-man-of-mystery/manifest.js
@@ -1061,7 +1061,7 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1997-austin-powers-international-man-of-mystery/playlist.js
     interval: 86400
   movie-1997-austin-powers-international-man-of-mystery-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/986a7606a389d93fb911b6eea8df6de85fe362f3/payloads/stash/movies/1997-austin-powers-international-man-of-mystery/subtitle.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/b8e21f53d31bbb784256c9e3fc5e3345d7866525/payloads/stash/movies/1997-austin-powers-international-man-of-mystery/subtitle.js
     interval: 86400
   movie-1992-a-few-good-men-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1992-a-few-good-men/manifest.js
@@ -1070,7 +1070,7 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1992-a-few-good-men/playlist.js
     interval: 86400
   movie-1992-a-few-good-men-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/986a7606a389d93fb911b6eea8df6de85fe362f3/payloads/stash/movies/1992-a-few-good-men/subtitle.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/b8e21f53d31bbb784256c9e3fc5e3345d7866525/payloads/stash/movies/1992-a-few-good-men/subtitle.js
     interval: 86400
   movie-2004-the-notebook-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2004-the-notebook/manifest.js
@@ -1079,7 +1079,7 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2004-the-notebook/playlist.js
     interval: 86400
   movie-2004-the-notebook-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/986a7606a389d93fb911b6eea8df6de85fe362f3/payloads/stash/movies/2004-the-notebook/subtitle.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/b8e21f53d31bbb784256c9e3fc5e3345d7866525/payloads/stash/movies/2004-the-notebook/subtitle.js
     interval: 86400
   movie-2012-the-five-year-engagement-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2012-the-five-year-engagement/manifest.js
@@ -1088,7 +1088,7 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2012-the-five-year-engagement/playlist.js
     interval: 86400
   movie-2012-the-five-year-engagement-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/986a7606a389d93fb911b6eea8df6de85fe362f3/payloads/stash/movies/2012-the-five-year-engagement/subtitle.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/b8e21f53d31bbb784256c9e3fc5e3345d7866525/payloads/stash/movies/2012-the-five-year-engagement/subtitle.js
     interval: 86400
   movie-2011-friends-with-benefits-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2011-friends-with-benefits/manifest.js
@@ -1097,7 +1097,7 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/2011-friends-with-benefits/playlist.js
     interval: 86400
   movie-2011-friends-with-benefits-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/986a7606a389d93fb911b6eea8df6de85fe362f3/payloads/stash/movies/2011-friends-with-benefits/subtitle.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/b8e21f53d31bbb784256c9e3fc5e3345d7866525/payloads/stash/movies/2011-friends-with-benefits/subtitle.js
     interval: 86400
   movie-1997-titanic-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1997-titanic/manifest.js
@@ -1106,5 +1106,5 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1997-titanic/playlist.js
     interval: 86400
   movie-1997-titanic-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/986a7606a389d93fb911b6eea8df6de85fe362f3/payloads/stash/movies/1997-titanic/subtitle.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/b8e21f53d31bbb784256c9e3fc5e3345d7866525/payloads/stash/movies/1997-titanic/subtitle.js
     interval: 86400
