@@ -1,5 +1,5 @@
 name: Apple TV 中文字幕
-desc: v261206a；Apple TV F1 和影视中文字幕，使用需开启 MitM 并安装、信任证书；GitHub：rexchen1803
+desc: v261207a；Apple TV F1 和影视中文字幕，使用需开启 MitM 并安装、信任证书；GitHub：rexchen1803
 
 http:
   mitm:
@@ -713,10 +713,25 @@ http:
       type: request
       require-body: false
       timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_replay_master\/abu-dhabi\/index\.m3u8\?rev=abu-dhabi-1207b-cf90c67c1e3e&src=.+$'
+      name: F1.Preview.AD.Master.request
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_replay_zh\/abu-dhabi\/index\.m3u8\?rev=abu-dhabi-1207b-cf90c67c1e3e&ref=umc\.cmr\.f1live\.sp\.5xb5wjzhk6mhqzefh6wbx9jl0&pathway=[A-Za-z0-9._-]+$'
+      name: F1.Preview.AD.Playlist.request
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_replay_zh\/abu-dhabi\/seg-\d{3}\.vtt\?rev=abu-dhabi-1207b-cf90c67c1e3e&ref=umc\.cmr\.f1live\.sp\.5xb5wjzhk6mhqzefh6wbx9jl0&pathway=[A-Za-z0-9._-]+$'
+      name: F1.Preview.AD.VTT.request
+      type: request
+      require-body: false
+      timeout: 30
 
 script-providers:
   apple-tv-playback-host-workaround:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/20eb4d5cdca1dc4f6d7262e1046bf83b66b2ae3d/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/uts-redirect.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d71da28b374a42d7e17a4c313ae0e82cb2894b38/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/uts-redirect.js
     interval: 86400
   f1-replay-track-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/35b5421e5efa54ff5d0617bcebec57eed325158a/payloads/stash/runtime/f1/replay_track_master.js
@@ -1131,4 +1146,13 @@ script-providers:
     interval: 86400
   f1-replay-las-vegas-formal-vtt:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/20eb4d5cdca1dc4f6d7262e1046bf83b66b2ae3d/payloads/stash/f1/2026/21-las-vegas-isolated.js
+    interval: 86400
+  F1.Preview.AD.Master.request:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d71da28b374a42d7e17a4c313ae0e82cb2894b38/payloads/stash/f1/previews/2026/23-abu-dhabi/master.js
+    interval: 86400
+  F1.Preview.AD.Playlist.request:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d71da28b374a42d7e17a4c313ae0e82cb2894b38/payloads/stash/f1/previews/2026/23-abu-dhabi/playlist.js
+    interval: 86400
+  F1.Preview.AD.VTT.request:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d71da28b374a42d7e17a4c313ae0e82cb2894b38/payloads/stash/f1/previews/2026/23-abu-dhabi/vtt.js
     interval: 86400

@@ -32,7 +32,7 @@
 </p>
 
 <p align="center">
-<a href="https://www.xiaohongshu.com/explore/6adcb90e000000002c012bc6?xsec_token=ABu1J6OT5gks2uuoViYBbaU0MLs_bbMllNuaAx9rTjpo8=&amp;xsec_source=pc_search" title="点击查看实机播放效果"><picture><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/content-f1-mobile-dark.svg"><source media="(max-width: 1279px)" srcset="assets/readme/content-f1-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/readme/content-f1-dark.svg"><img src="assets/readme/content-f1.svg" alt="Apple TV F1 · 点击查看实机播放效果"></picture></a><a href="https://www.xiaohongshu.com/explore/6ae9f7ec00000000030066fe?xsec_token=ABoB_t5zavPzsRDsfnqCvZDMVGuzU65QAqOs3HzTqIaQA=&amp;xsec_source=pc_search" title="点击查看实机播放效果"><picture><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/content-movie-mobile-dark.svg"><source media="(max-width: 1279px)" srcset="assets/readme/content-movie-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/readme/content-movie-dark.svg"><img src="assets/readme/content-movie.svg" alt="Apple TV 经典电影 · 20 部 · 12 月 · 点击查看实机播放效果"></picture></a>
+<a href="https://xhslink.cn/o/4pjgdkZaA9z" title="点击查看实机播放效果"><picture><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/content-f1-mobile-dark.svg"><source media="(max-width: 1279px)" srcset="assets/readme/content-f1-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/readme/content-f1-dark.svg"><img src="assets/readme/content-f1.svg" alt="Apple TV F1 · 点击查看实机播放效果"></picture></a><a href="https://www.xiaohongshu.com/explore/6ae9f7ec00000000030066fe?xsec_token=ABoB_t5zavPzsRDsfnqCvZDMVGuzU65QAqOs3HzTqIaQA=&amp;xsec_source=pc_search" title="点击查看实机播放效果"><picture><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/content-movie-mobile-dark.svg"><source media="(max-width: 1279px)" srcset="assets/readme/content-movie-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/readme/content-movie-dark.svg"><img src="assets/readme/content-movie.svg" alt="Apple TV 经典电影 · 20 部 · 12 月 · 点击查看实机播放效果"></picture></a>
 </p>
 
 <p align="center"><img src="assets/readme/divider.svg" alt=""></p>
@@ -125,13 +125,16 @@ https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/main/surge/a
 </p>
 
 <p align="center">
-<a href="https://x.com/rexchen1803"><picture><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/s-x-mobile-dark.svg">
+<a href="https://x.com/rexchen"><picture><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/s-x-mobile-dark.svg">
   <source media="(max-width: 1279px)" srcset="assets/readme/s-x-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/s-x-dark.svg"><img src="assets/readme/s-x.svg" alt="X @rexchen1803"></picture></a>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/s-x-dark.svg"><img src="assets/readme/s-x.svg" alt="关注 X"></picture></a>
+<a href="https://www.xiaohongshu.com/user/profile/68851211000000001d017489"><picture><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/s-xhs-mobile-dark.svg">
+  <source media="(max-width: 1279px)" srcset="assets/readme/s-xhs-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/s-xhs-dark.svg"><img src="assets/readme/s-xhs.svg" alt="关注 Rednote"></picture></a>
 <a href="https://t.me/rexchen26"><picture><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/s-tg-mobile-dark.svg">
   <source media="(max-width: 1279px)" srcset="assets/readme/s-tg-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/s-tg-dark.svg"><img src="assets/readme/s-tg.svg" alt="Telegram 交流群 @rexchen26"></picture></a>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/s-tg-dark.svg"><img src="assets/readme/s-tg.svg" alt="加入 TG 群"></picture></a>
 <a href="https://rexchen.si"><picture><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/s-site-mobile-dark.svg">
   <source media="(max-width: 1279px)" srcset="assets/readme/s-site-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/s-site-dark.svg"><img src="assets/readme/s-site.svg" alt="rexchen.si"></picture></a>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/s-site-dark.svg"><img src="assets/readme/s-site.svg" alt="前往 Website"></picture></a>
 </p>

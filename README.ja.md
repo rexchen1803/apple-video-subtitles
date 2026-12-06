@@ -32,7 +32,7 @@
 </p>
 
 <p align="center">
-<a href="https://www.xiaohongshu.com/explore/6adcb90e000000002c012bc6?xsec_token=ABu1J6OT5gks2uuoViYBbaU0MLs_bbMllNuaAx9rTjpo8=&amp;xsec_source=pc_search" title="実機での再生を見る"><picture><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/ja/content-f1-mobile-dark.svg"><source media="(max-width: 1279px)" srcset="assets/readme/ja/content-f1-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/readme/ja/content-f1-dark.svg"><img src="assets/readme/ja/content-f1.svg" alt="Apple TV F1 決勝レースのリプレイ · 実機での再生を見る"></picture></a><a href="https://www.xiaohongshu.com/explore/6ae9f7ec00000000030066fe?xsec_token=ABoB_t5zavPzsRDsfnqCvZDMVGuzU65QAqOs3HzTqIaQA=&amp;xsec_source=pc_search" title="実機での再生を見る"><picture><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/ja/content-movie-mobile-dark.svg"><source media="(max-width: 1279px)" srcset="assets/readme/ja/content-movie-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/readme/ja/content-movie-dark.svg"><img src="assets/readme/ja/content-movie.svg" alt="Apple TVの名作映画 · 20本 · 12月 · 実機での再生を見る"></picture></a>
+<a href="https://xhslink.cn/o/4pjgdkZaA9z" title="実機での再生を見る"><picture><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/ja/content-f1-mobile-dark.svg"><source media="(max-width: 1279px)" srcset="assets/readme/ja/content-f1-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/readme/ja/content-f1-dark.svg"><img src="assets/readme/ja/content-f1.svg" alt="Apple TV F1 決勝レースのリプレイ · 実機での再生を見る"></picture></a><a href="https://www.xiaohongshu.com/explore/6ae9f7ec00000000030066fe?xsec_token=ABoB_t5zavPzsRDsfnqCvZDMVGuzU65QAqOs3HzTqIaQA=&amp;xsec_source=pc_search" title="実機での再生を見る"><picture><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/ja/content-movie-mobile-dark.svg"><source media="(max-width: 1279px)" srcset="assets/readme/ja/content-movie-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/readme/ja/content-movie-dark.svg"><img src="assets/readme/ja/content-movie.svg" alt="Apple TVの名作映画 · 20本 · 12月 · 実機での再生を見る"></picture></a>
 </p>
 
 <p align="center"><img src="assets/readme/ja/divider.svg" alt=""></p>
@@ -125,13 +125,16 @@ https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/main/surge/a
 </p>
 
 <p align="center">
-<a href="https://x.com/rexchen1803"><picture><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/ja/s-x-mobile-dark.svg">
+<a href="https://x.com/rexchen"><picture><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/ja/s-x-mobile-dark.svg">
   <source media="(max-width: 1279px)" srcset="assets/readme/ja/s-x-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/ja/s-x-dark.svg"><img src="assets/readme/ja/s-x.svg" alt="X @rexchen1803"></picture></a>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/ja/s-x-dark.svg"><img src="assets/readme/ja/s-x.svg" alt="Xをフォロー"></picture></a>
+<a href="https://www.xiaohongshu.com/user/profile/68851211000000001d017489"><picture><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/ja/s-xhs-mobile-dark.svg">
+  <source media="(max-width: 1279px)" srcset="assets/readme/ja/s-xhs-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/ja/s-xhs-dark.svg"><img src="assets/readme/ja/s-xhs.svg" alt="Rednote フォロー"></picture></a>
 <a href="https://t.me/rexchen26"><picture><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/ja/s-tg-mobile-dark.svg">
   <source media="(max-width: 1279px)" srcset="assets/readme/ja/s-tg-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/ja/s-tg-dark.svg"><img src="assets/readme/ja/s-tg.svg" alt="Telegram グループ @rexchen26"></picture></a>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/ja/s-tg-dark.svg"><img src="assets/readme/ja/s-tg.svg" alt="TGグループに参加"></picture></a>
 <a href="https://rexchen.si"><picture><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/ja/s-site-mobile-dark.svg">
   <source media="(max-width: 1279px)" srcset="assets/readme/ja/s-site-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/ja/s-site-dark.svg"><img src="assets/readme/ja/s-site.svg" alt="rexchen.si"></picture></a>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/ja/s-site-dark.svg"><img src="assets/readme/ja/s-site.svg" alt="サイトへ"></picture></a>
 </p>
