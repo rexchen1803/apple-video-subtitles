@@ -1,5 +1,5 @@
 name: Apple TV 中文字幕
-desc: v261204a；Apple TV F1 和影视中文字幕，使用需开启 MitM 并安装、信任证书；GitHub：rexchen1803
+desc: v261206a；Apple TV F1 和影视中文字幕，使用需开启 MitM 并安装、信任证书；GitHub：rexchen1803
 
 http:
   mitm:
@@ -698,10 +698,25 @@ http:
       type: request
       require-body: false
       timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_replay_master/las-vegas/index\.m3u8(?:\?.*)?$'
+      name: f1-replay-las-vegas-formal-master
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_replay_zh/las-vegas/index\.m3u8(?:\?.*)?$'
+      name: f1-replay-las-vegas-formal-playlist
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_replay_zh/las-vegas/seg-\d{3}\.webvtt(?:\?.*)?$'
+      name: f1-replay-las-vegas-formal-vtt
+      type: request
+      require-body: false
+      timeout: 30
 
 script-providers:
   apple-tv-playback-host-workaround:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/040f3201d3ef97e721dfb5796660f029f0ed2552/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/uts-redirect.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/20eb4d5cdca1dc4f6d7262e1046bf83b66b2ae3d/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/uts-redirect.js
     interval: 86400
   f1-replay-track-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/35b5421e5efa54ff5d0617bcebec57eed325158a/payloads/stash/runtime/f1/replay_track_master.js
@@ -1107,4 +1122,13 @@ script-providers:
     interval: 86400
   movie-1997-titanic-vtt:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/b8e21f53d31bbb784256c9e3fc5e3345d7866525/payloads/stash/movies/1997-titanic/subtitle.js
+    interval: 86400
+  f1-replay-las-vegas-formal-master:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/20eb4d5cdca1dc4f6d7262e1046bf83b66b2ae3d/payloads/stash/runtime/f1/21-las-vegas-master.js
+    interval: 86400
+  f1-replay-las-vegas-formal-playlist:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/20eb4d5cdca1dc4f6d7262e1046bf83b66b2ae3d/payloads/stash/runtime/f1/21-las-vegas-playlist.js
+    interval: 86400
+  f1-replay-las-vegas-formal-vtt:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/20eb4d5cdca1dc4f6d7262e1046bf83b66b2ae3d/payloads/stash/f1/2026/21-las-vegas-isolated.js
     interval: 86400
