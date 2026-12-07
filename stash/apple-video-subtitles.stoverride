@@ -1,5 +1,5 @@
 name: Apple TV 中文字幕
-desc: v261207b；Apple TV F1 和影视中文字幕，使用需开启 MitM 并安装、信任证书；GitHub：rexchen1803
+desc: v261207c；Apple TV F1 和影视中文字幕，使用需开启 MitM 并安装、信任证书；GitHub：rexchen1803
 
 http:
   mitm:
@@ -751,7 +751,7 @@ http:
 
 script-providers:
   apple-tv-playback-host-workaround:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/aecc1f88354c0777a31915693b6941b2541e01eb/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/uts-redirect.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/2ddb00e197353aebec011a353d5079c42976786c/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/uts-redirect.js
     interval: 86400
   f1-replay-track-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/35b5421e5efa54ff5d0617bcebec57eed325158a/payloads/stash/runtime/f1/replay_track_master.js
@@ -991,7 +991,7 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/2026/13-italy-monza-isolated.js
     interval: 86400
   f1-race-in-30-master:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/aecc1f88354c0777a31915693b6941b2541e01eb/payloads/stash/f1/highlights/2026/race-in-30/master.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/2ddb00e197353aebec011a353d5079c42976786c/payloads/stash/f1/highlights/2026/race-in-30/master.js
     interval: 86400
   f1-race-in-30-playlist-1:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c9de5ae6831767f1dfe479d8a684c6c24ce9d015/payloads/stash/f1/highlights/2026/race-in-30/track-1.js
