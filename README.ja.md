@@ -5,7 +5,7 @@
   <source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/ja/hero-mobile-dark.svg">
   <source media="(max-width: 1279px)" srcset="assets/readme/ja/hero-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme/ja/hero-dark.svg">
-  <img src="assets/readme/ja/hero.svg" alt="Apple Video Subtitles — Apple TV F1と名作映画の中国語字幕 · Stash · Shadowrocket · Quantumult X · Surge">
+  <img src="assets/readme/ja/hero.svg" alt="Apple Video Subtitles — Apple TV F1と名作映画の中国語字幕 · Stash · Shadowrocket · Quantumult X · Surge · Loon">
 </picture>
 </p>
 
@@ -107,6 +107,12 @@ https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/main/quantum
 
 ```text
 https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/main/surge/apple-video-subtitles.sgmodule
+```
+
+<h3 align="center">Loon · プラグイン</h3>
+
+```text
+https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/main/loon/apple-video-subtitles.plugin
 ```
 
 <p align="center"><img src="assets/readme/ja/divider.svg" alt=""></p>
