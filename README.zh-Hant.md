@@ -1,42 +1,27 @@
 <p align="center"><a href="README.md">简体中文</a> · <a href="README.zh-Hant.md">繁體中文</a> · <a href="README.en.md">English</a> · <a href="README.ja.md">日本語</a></p>
 
 <p align="center">
-<picture>
-  <source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/hero-mobile-dark.svg">
-  <source media="(max-width: 1279px)" srcset="assets/readme/zh-Hant/hero-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/hero-dark.svg">
-  <img src="assets/readme/zh-Hant/hero.svg" alt="Apple Video Subtitles — 為 Apple TV F1 與經典電影提供中文字幕 · Stash · Shadowrocket · Quantumult X · Surge · Loon">
-</picture>
+<picture><source media="(max-width: 1279px)" srcset="assets/readme/zh-Hant/hero-mobile-adaptive.svg"><img src="assets/readme/zh-Hant/hero-adaptive.svg" alt="Apple Video Subtitles — 為 Apple TV F1 與經典電影提供中文字幕 · Stash · Shadowrocket · Quantumult X · Surge · Loon"></picture>
 </p>
 
 <p align="center">
 <a href="https://apps.apple.com/us/app/dnspeed/id6810977106" title="了解 DNSpeed">
-<picture>
-  <source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/dnspeed-banner-mobile-dark.svg">
-  <source media="(max-width: 1279px)" srcset="assets/readme/zh-Hant/dnspeed-banner-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/dnspeed-banner-dark.svg">
-  <img src="assets/readme/zh-Hant/dnspeed-banner.svg" alt="DNSpeed · 現已推出 · 告別 Apple TV 直連卡頓，流暢觀影 · F1 直播繞過代理，大幅節省代理流量">
-</picture>
+<picture><source media="(max-width: 1279px)" srcset="assets/readme/zh-Hant/dnspeed-banner-mobile.svg"><img src="assets/readme/zh-Hant/dnspeed-banner.svg" alt="DNSpeed · 現已推出 · 告別 Apple TV 直連卡頓，流暢觀影 · F1 直播繞過代理，大幅節省代理流量"></picture>
 </a>
 </p>
 
 <p align="center"><img src="assets/readme/zh-Hant/divider.svg" alt=""></p>
 
 <p id="content" align="center">
-<picture>
-  <source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/h-content-mobile-dark.svg">
-  <source media="(max-width: 1279px)" srcset="assets/readme/zh-Hant/h-content-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/h-content-dark.svg">
-  <img src="assets/readme/zh-Hant/h-content.svg" alt="內容收錄">
-</picture>
+<picture><source media="(max-width: 1279px)" srcset="assets/readme/zh-Hant/h-content-mobile-adaptive.svg"><img src="assets/readme/zh-Hant/h-content-adaptive.svg" alt="內容收錄"></picture>
 </p>
 
 <p align="center">
-<a href="https://xhslink.cn/o/4pjgdkZaA9z" title="點擊查看實機播放效果"><picture><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/content-f1-mobile-dark.svg"><source media="(max-width: 1279px)" srcset="assets/readme/zh-Hant/content-f1-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/content-f1-dark.svg"><img src="assets/readme/zh-Hant/content-f1.svg" alt="Apple TV F1 正賽回放 · 點擊查看實機播放效果"></picture></a><a href="https://www.xiaohongshu.com/explore/6ae9f7ec00000000030066fe?xsec_token=ABoB_t5zavPzsRDsfnqCvZDMVGuzU65QAqOs3HzTqIaQA=&amp;xsec_source=pc_search" title="點擊查看實機播放效果"><picture><source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/content-movie-mobile-dark.svg"><source media="(max-width: 1279px)" srcset="assets/readme/zh-Hant/content-movie-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/content-movie-dark.svg"><img src="assets/readme/zh-Hant/content-movie.svg" alt="Apple TV 經典電影 · 20 部 · 12 月 · 點擊查看實機播放效果"></picture></a>
+<a href="https://xhslink.cn/o/4pjgdkZaA9z" title="點擊查看實機播放效果"><picture><source media="(max-width: 1279px)" srcset="assets/readme/zh-Hant/content-f1-mobile-adaptive.svg"><img src="assets/readme/zh-Hant/content-f1-adaptive.svg" alt="Apple TV F1 正賽回放 · 點擊查看實機播放效果"></picture></a><a href="https://www.xiaohongshu.com/explore/6ae9f7ec00000000030066fe?xsec_token=ABoB_t5zavPzsRDsfnqCvZDMVGuzU65QAqOs3HzTqIaQA=&amp;xsec_source=pc_search" title="點擊查看實機播放效果"><picture><source media="(max-width: 1279px)" srcset="assets/readme/zh-Hant/content-movie-mobile-adaptive.svg"><img src="assets/readme/zh-Hant/content-movie-adaptive.svg" alt="Apple TV 經典電影 · 20 部 · 12 月 · 點擊查看實機播放效果"></picture></a>
 </p>
 
 <div id="f1">
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/review-f1-header-dark.svg"><img src="assets/readme/zh-Hant/review-f1-header.svg" width="100%" align="top" alt="Formula 1 · Apple TV"></picture></p>
+<p align="center"><picture><img src="assets/readme/zh-Hant/review-f1-header-adaptive.svg" width="100%" align="top" alt="Formula 1 · Apple TV"></picture></p>
 
 <p align="center"><img src="assets/readme/zh-Hant/review-races/r01-name.svg" width="47.5%" align="top" alt="R01 AUSTRALIAN GRAND PRIX"><a href="https://tv.apple.com/us/sporting-event/australia-race/umc.cse.zdi2cpjn1u5uhi5b9i2tc2dp"><img src="assets/readme/zh-Hant/review-races/r01-full.svg" width="17.5%" align="top" alt="完整重播"></a><a href="https://tv.apple.com/us/sporting-event/australia-race/umc.cse.zdi2cpjn1u5uhi5b9i2tc2dp?ctx_brand=tvs.sbd.4000%2Ctvs.sbd.241000&amp;playableId=tvs.sbd.4000%3A2601B1_R30%3A5ac927fc"><img src="assets/readme/zh-Hant/review-races/r01-condensed.svg" width="17.5%" align="top" alt="精華 30 分鐘"></a><a href="https://tv.apple.com/us/clip/australian-gp-highlights-3726/umc.cmc.1keohsl1eh7r5u0kw9kws8ywp?targetId=umc.cse.zdi2cpjn1u5uhi5b9i2tc2dp&amp;targetType=SportingEvent"><img src="assets/readme/zh-Hant/review-races/r01-short.svg" width="17.5%" align="top" alt="賽事精華"></a><br>
 <img src="assets/readme/zh-Hant/review-races/r02-name.svg" width="47.5%" align="top" alt="R02 CHINESE GRAND PRIX"><a href="https://tv.apple.com/us/sporting-event/china-race/umc.cse.5w7ooj0hf6wf4jz4ze8uztna3"><img src="assets/readme/zh-Hant/review-races/r02-full.svg" width="17.5%" align="top" alt="完整重播"></a><a href="https://tv.apple.com/us/sporting-event/china-race/umc.cse.5w7ooj0hf6wf4jz4ze8uztna3?ctx_brand=tvs.sbd.4000%2Ctvs.sbd.241000&amp;playableId=tvs.sbd.4000%3A2602B1_R30%3A5ac927fc"><img src="assets/readme/zh-Hant/review-races/r02-condensed.svg" width="17.5%" align="top" alt="精華 30 分鐘"></a><a href="https://tv.apple.com/us/clip/chinese-gp-highlights-31426/umc.cmc.4vh7si40ipqco4t7ey4m664vd?targetId=umc.cse.5w7ooj0hf6wf4jz4ze8uztna3&amp;targetType=SportingEvent"><img src="assets/readme/zh-Hant/review-races/r02-short.svg" width="17.5%" align="top" alt="賽事精華"></a><br>
@@ -64,31 +49,21 @@
 </div>
 
 <div id="movies">
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/review-movies/title-dark.svg"><img src="assets/readme/zh-Hant/review-movies/title.svg" width="100%" align="top" alt="Apple TV 經典電影"></picture><br>
-<a href="https://tv.apple.com/us/movie/passengers/umc.cmc.71hhz99pyx76xv9yzd4wjg7g7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/review-movies/01-dark.svg"><img src="assets/readme/zh-Hant/review-movies/01.svg" width="20%" align="top" alt="Passengers"></picture></a><a href="https://tv.apple.com/us/movie/the-nice-guys/umc.cmc.3d7jpq67ivm8he8ndug7lmr63"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/review-movies/02-dark.svg"><img src="assets/readme/zh-Hant/review-movies/02.svg" width="20%" align="top" alt="The Nice Guys"></picture></a><a href="https://tv.apple.com/us/movie/interstellar/umc.cmc.1vrwat5k1ucm5k42q97ioqyq3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/review-movies/03-dark.svg"><img src="assets/readme/zh-Hant/review-movies/03.svg" width="20%" align="top" alt="Interstellar"></picture></a><a href="https://tv.apple.com/us/movie/the-great-gatsby/umc.cmc.6g93mscp6hq913vboblz5oxz6"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/review-movies/04-dark.svg"><img src="assets/readme/zh-Hant/review-movies/04.svg" width="20%" align="top" alt="The Great Gatsby"></picture></a><a href="https://tv.apple.com/us/movie/the-five-year-engagement/umc.cmc.49964thp26mxm7v5i9qwoi1z4"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/review-movies/05-dark.svg"><img src="assets/readme/zh-Hant/review-movies/05.svg" width="20%" align="top" alt="The Five-Year Engagement"></picture></a><br>
-<a href="https://tv.apple.com/us/movie/friends-with-benefits/umc.cmc.5ekrdvvhhj37ih036yjzx9flt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/review-movies/06-dark.svg"><img src="assets/readme/zh-Hant/review-movies/06.svg" width="20%" align="top" alt="Friends With Benefits"></picture></a><a href="https://tv.apple.com/us/movie/shutter-island/umc.cmc.1n432wlu275a0640043zypfsj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/review-movies/07-dark.svg"><img src="assets/readme/zh-Hant/review-movies/07.svg" width="20%" align="top" alt="Shutter Island"></picture></a><a href="https://tv.apple.com/us/movie/pineapple-express/umc.cmc.3shg9fbdo1equ7b34ycm5v3eg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/review-movies/08-dark.svg"><img src="assets/readme/zh-Hant/review-movies/08.svg" width="20%" align="top" alt="Pineapple Express"></picture></a><a href="https://tv.apple.com/us/movie/get-smart/umc.cmc.6omfkui754hy1907q88mrt3g2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/review-movies/09-dark.svg"><img src="assets/readme/zh-Hant/review-movies/09.svg" width="20%" align="top" alt="Get Smart"></picture></a><a href="https://tv.apple.com/us/movie/the-notebook/umc.cmc.2c4fe2l41ytc6uz845wyzxyb8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/review-movies/10-dark.svg"><img src="assets/readme/zh-Hant/review-movies/10.svg" width="20%" align="top" alt="The Notebook"></picture></a><br>
-<a href="https://tv.apple.com/us/movie/the-last-samurai/umc.cmc.4vzvtd5vh1p5isy91y7zsj0y9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/review-movies/11-dark.svg"><img src="assets/readme/zh-Hant/review-movies/11.svg" width="20%" align="top" alt="The Last Samurai"></picture></a><a href="https://tv.apple.com/us/movie/magnolia/umc.cmc.mbdys1lghcq89larr77nlxnb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/review-movies/12-dark.svg"><img src="assets/readme/zh-Hant/review-movies/12.svg" width="20%" align="top" alt="Magnolia"></picture></a><a href="https://tv.apple.com/us/movie/titanic/umc.cmc.2xfg89gkgo2469x0985e0eqq7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/review-movies/13-dark.svg"><img src="assets/readme/zh-Hant/review-movies/13.svg" width="20%" align="top" alt="Titanic"></picture></a><a href="https://tv.apple.com/us/movie/contact/umc.cmc.3fpox502wnyj3pvd4004c1e2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/review-movies/14-dark.svg"><img src="assets/readme/zh-Hant/review-movies/14.svg" width="20%" align="top" alt="Contact"></picture></a><a href="https://tv.apple.com/us/movie/austin-powers-international-man-of-mystery/umc.cmc.j48mksguht2pv6kwd9lzm3os"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/review-movies/15-dark.svg"><img src="assets/readme/zh-Hant/review-movies/15.svg" width="20%" align="top" alt="Austin Powers: International Man of Mystery"></picture></a><br>
-<a href="https://tv.apple.com/us/movie/12-monkeys/umc.cmc.49nuxpa3uc9ezls951h0ra32r"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/review-movies/16-dark.svg"><img src="assets/readme/zh-Hant/review-movies/16.svg" width="20%" align="top" alt="12 Monkeys"></picture></a><a href="https://tv.apple.com/us/movie/a-few-good-men/umc.cmc.6wszxwcjuswfe0u5s0uw6v4fi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/review-movies/17-dark.svg"><img src="assets/readme/zh-Hant/review-movies/17.svg" width="20%" align="top" alt="A Few Good Men"></picture></a><a href="https://tv.apple.com/us/movie/dead-poets-society/umc.cmc.40eizj37hvedszozcidhgpari"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/review-movies/18-dark.svg"><img src="assets/readme/zh-Hant/review-movies/18.svg" width="20%" align="top" alt="Dead Poets Society"></picture></a><a href="https://tv.apple.com/us/movie/big/umc.cmc.63shspjw8f8vnl45r7zw9i3jx"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/review-movies/19-dark.svg"><img src="assets/readme/zh-Hant/review-movies/19.svg" width="20%" align="top" alt="Big"></picture></a><a href="https://tv.apple.com/us/movie/the-karate-kid/umc.cmc.35sgeb85f20mzxp5wv4qo7w0o"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/review-movies/20-dark.svg"><img src="assets/readme/zh-Hant/review-movies/20.svg" width="20%" align="top" alt="The Karate Kid"></picture></a></p>
+<p align="center"><picture><img src="assets/readme/zh-Hant/review-movies/title-adaptive.svg" width="100%" align="top" alt="Apple TV 經典電影"></picture><br>
+<a href="https://tv.apple.com/us/movie/passengers/umc.cmc.71hhz99pyx76xv9yzd4wjg7g7"><picture><img src="assets/readme/zh-Hant/review-movies/01-adaptive.svg" width="20%" align="top" alt="Passengers"></picture></a><a href="https://tv.apple.com/us/movie/the-nice-guys/umc.cmc.3d7jpq67ivm8he8ndug7lmr63"><picture><img src="assets/readme/zh-Hant/review-movies/02-adaptive.svg" width="20%" align="top" alt="The Nice Guys"></picture></a><a href="https://tv.apple.com/us/movie/interstellar/umc.cmc.1vrwat5k1ucm5k42q97ioqyq3"><picture><img src="assets/readme/zh-Hant/review-movies/03-adaptive.svg" width="20%" align="top" alt="Interstellar"></picture></a><a href="https://tv.apple.com/us/movie/the-great-gatsby/umc.cmc.6g93mscp6hq913vboblz5oxz6"><picture><img src="assets/readme/zh-Hant/review-movies/04-adaptive.svg" width="20%" align="top" alt="The Great Gatsby"></picture></a><a href="https://tv.apple.com/us/movie/the-five-year-engagement/umc.cmc.49964thp26mxm7v5i9qwoi1z4"><picture><img src="assets/readme/zh-Hant/review-movies/05-adaptive.svg" width="20%" align="top" alt="The Five-Year Engagement"></picture></a><br>
+<a href="https://tv.apple.com/us/movie/friends-with-benefits/umc.cmc.5ekrdvvhhj37ih036yjzx9flt"><picture><img src="assets/readme/zh-Hant/review-movies/06-adaptive.svg" width="20%" align="top" alt="Friends With Benefits"></picture></a><a href="https://tv.apple.com/us/movie/shutter-island/umc.cmc.1n432wlu275a0640043zypfsj"><picture><img src="assets/readme/zh-Hant/review-movies/07-adaptive.svg" width="20%" align="top" alt="Shutter Island"></picture></a><a href="https://tv.apple.com/us/movie/pineapple-express/umc.cmc.3shg9fbdo1equ7b34ycm5v3eg"><picture><img src="assets/readme/zh-Hant/review-movies/08-adaptive.svg" width="20%" align="top" alt="Pineapple Express"></picture></a><a href="https://tv.apple.com/us/movie/get-smart/umc.cmc.6omfkui754hy1907q88mrt3g2"><picture><img src="assets/readme/zh-Hant/review-movies/09-adaptive.svg" width="20%" align="top" alt="Get Smart"></picture></a><a href="https://tv.apple.com/us/movie/the-notebook/umc.cmc.2c4fe2l41ytc6uz845wyzxyb8"><picture><img src="assets/readme/zh-Hant/review-movies/10-adaptive.svg" width="20%" align="top" alt="The Notebook"></picture></a><br>
+<a href="https://tv.apple.com/us/movie/the-last-samurai/umc.cmc.4vzvtd5vh1p5isy91y7zsj0y9"><picture><img src="assets/readme/zh-Hant/review-movies/11-adaptive.svg" width="20%" align="top" alt="The Last Samurai"></picture></a><a href="https://tv.apple.com/us/movie/magnolia/umc.cmc.mbdys1lghcq89larr77nlxnb"><picture><img src="assets/readme/zh-Hant/review-movies/12-adaptive.svg" width="20%" align="top" alt="Magnolia"></picture></a><a href="https://tv.apple.com/us/movie/titanic/umc.cmc.2xfg89gkgo2469x0985e0eqq7"><picture><img src="assets/readme/zh-Hant/review-movies/13-adaptive.svg" width="20%" align="top" alt="Titanic"></picture></a><a href="https://tv.apple.com/us/movie/contact/umc.cmc.3fpox502wnyj3pvd4004c1e2"><picture><img src="assets/readme/zh-Hant/review-movies/14-adaptive.svg" width="20%" align="top" alt="Contact"></picture></a><a href="https://tv.apple.com/us/movie/austin-powers-international-man-of-mystery/umc.cmc.j48mksguht2pv6kwd9lzm3os"><picture><img src="assets/readme/zh-Hant/review-movies/15-adaptive.svg" width="20%" align="top" alt="Austin Powers: International Man of Mystery"></picture></a><br>
+<a href="https://tv.apple.com/us/movie/12-monkeys/umc.cmc.49nuxpa3uc9ezls951h0ra32r"><picture><img src="assets/readme/zh-Hant/review-movies/16-adaptive.svg" width="20%" align="top" alt="12 Monkeys"></picture></a><a href="https://tv.apple.com/us/movie/a-few-good-men/umc.cmc.6wszxwcjuswfe0u5s0uw6v4fi"><picture><img src="assets/readme/zh-Hant/review-movies/17-adaptive.svg" width="20%" align="top" alt="A Few Good Men"></picture></a><a href="https://tv.apple.com/us/movie/dead-poets-society/umc.cmc.40eizj37hvedszozcidhgpari"><picture><img src="assets/readme/zh-Hant/review-movies/18-adaptive.svg" width="20%" align="top" alt="Dead Poets Society"></picture></a><a href="https://tv.apple.com/us/movie/big/umc.cmc.63shspjw8f8vnl45r7zw9i3jx"><picture><img src="assets/readme/zh-Hant/review-movies/19-adaptive.svg" width="20%" align="top" alt="Big"></picture></a><a href="https://tv.apple.com/us/movie/the-karate-kid/umc.cmc.35sgeb85f20mzxp5wv4qo7w0o"><picture><img src="assets/readme/zh-Hant/review-movies/20-adaptive.svg" width="20%" align="top" alt="The Karate Kid"></picture></a></p>
 </div>
 
 <p align="center"><img src="assets/readme/zh-Hant/divider.svg" alt=""></p>
 
 <p id="guide" align="center">
-<picture>
-  <source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/h-guide-mobile-dark.svg">
-  <source media="(max-width: 1279px)" srcset="assets/readme/zh-Hant/h-guide-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/h-guide-dark.svg">
-  <img src="assets/readme/zh-Hant/h-guide.svg" alt="使用說明">
-</picture>
+<picture><source media="(max-width: 1279px)" srcset="assets/readme/zh-Hant/h-guide-mobile-adaptive.svg"><img src="assets/readme/zh-Hant/h-guide-adaptive.svg" alt="使用說明"></picture>
 </p>
 
 <p align="center">
-<picture>
-  <source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/steps-mobile-dark.svg">
-  <source media="(max-width: 1279px)" srcset="assets/readme/zh-Hant/steps-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/steps-dark.svg">
-  <img src="assets/readme/zh-Hant/steps.svg" alt="三步驟：信任憑證、啟用 MITM、啟用模組">
-</picture>
+<picture><source media="(max-width: 1279px)" srcset="assets/readme/zh-Hant/steps-mobile-adaptive.svg"><img src="assets/readme/zh-Hant/steps-adaptive.svg" alt="三步驟：信任憑證、啟用 MITM、啟用模組"></picture>
 </p>
 
 <p align="center"><a href="https://www.behoss.com/insights/library/2026-09-12-apple-video-subtitles-installation-guide/"><img src="assets/readme/zh-Hant/b-cert.svg" alt="憑證安裝教學" width="320"></a></p>
@@ -96,12 +71,7 @@
 <div id="modules">
 
 <h3 align="center">
-<picture>
-  <source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/c-stash-mobile-dark.svg">
-  <source media="(max-width: 1279px)" srcset="assets/readme/zh-Hant/c-stash-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/c-stash-dark.svg">
-  <img src="assets/readme/zh-Hant/c-stash.svg" alt="Stash · 覆寫">
-</picture>
+<picture><source media="(max-width: 1279px)" srcset="assets/readme/zh-Hant/c-stash-mobile-adaptive.svg"><img src="assets/readme/zh-Hant/c-stash-adaptive.svg" alt="Stash · 覆寫"></picture>
 </h3>
 
 ```text
@@ -109,12 +79,7 @@ https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/main/stash/a
 ```
 
 <h3 align="center">
-<picture>
-  <source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/c-shadowrocket-mobile-dark.svg">
-  <source media="(max-width: 1279px)" srcset="assets/readme/zh-Hant/c-shadowrocket-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/c-shadowrocket-dark.svg">
-  <img src="assets/readme/zh-Hant/c-shadowrocket.svg" alt="Shadowrocket · 模組">
-</picture>
+<picture><source media="(max-width: 1279px)" srcset="assets/readme/zh-Hant/c-shadowrocket-mobile-adaptive.svg"><img src="assets/readme/zh-Hant/c-shadowrocket-adaptive.svg" alt="Shadowrocket · 模組"></picture>
 </h3>
 
 ```text
@@ -122,12 +87,7 @@ https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/main/shadowr
 ```
 
 <h3 align="center">
-<picture>
-  <source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/c-quantumultx-mobile-dark.svg">
-  <source media="(max-width: 1279px)" srcset="assets/readme/zh-Hant/c-quantumultx-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/c-quantumultx-dark.svg">
-  <img src="assets/readme/zh-Hant/c-quantumultx.svg" alt="Quantumult X · 重寫">
-</picture>
+<picture><source media="(max-width: 1279px)" srcset="assets/readme/zh-Hant/c-quantumultx-mobile-adaptive.svg"><img src="assets/readme/zh-Hant/c-quantumultx-adaptive.svg" alt="Quantumult X · 重寫"></picture>
 </h3>
 
 ```text
@@ -135,12 +95,7 @@ https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/main/quantum
 ```
 
 <h3 align="center">
-<picture>
-  <source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/c-surge-mobile-dark.svg">
-  <source media="(max-width: 1279px)" srcset="assets/readme/zh-Hant/c-surge-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/c-surge-dark.svg">
-  <img src="assets/readme/zh-Hant/c-surge.svg" alt="Surge · 模組">
-</picture>
+<picture><source media="(max-width: 1279px)" srcset="assets/readme/zh-Hant/c-surge-mobile-adaptive.svg"><img src="assets/readme/zh-Hant/c-surge-adaptive.svg" alt="Surge · 模組"></picture>
 </h3>
 
 ```text
@@ -148,12 +103,7 @@ https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/main/surge/a
 ```
 
 <h3 align="center">
-<picture>
-  <source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/c-loon-mobile-dark.svg">
-  <source media="(max-width: 1279px)" srcset="assets/readme/zh-Hant/c-loon-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/c-loon-dark.svg">
-  <img src="assets/readme/zh-Hant/c-loon.svg" alt="Loon · 外掛">
-</picture>
+<picture><source media="(max-width: 1279px)" srcset="assets/readme/zh-Hant/c-loon-mobile-adaptive.svg"><img src="assets/readme/zh-Hant/c-loon-adaptive.svg" alt="Loon · 外掛"></picture>
 </h3>
 
 ```text
@@ -165,12 +115,7 @@ https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/main/loon/ap
 <p align="center"><img src="assets/readme/zh-Hant/divider.svg" alt=""></p>
 
 <p id="community" align="center">
-<picture>
-  <source media="(max-width: 1279px) and (prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/h-support-mobile-dark.svg">
-  <source media="(max-width: 1279px)" srcset="assets/readme/zh-Hant/h-support-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/zh-Hant/h-support-dark.svg">
-  <img src="assets/readme/zh-Hant/h-support.svg" alt="支持與交流">
-</picture>
+<picture><source media="(max-width: 1279px)" srcset="assets/readme/zh-Hant/h-support-mobile-adaptive.svg"><img src="assets/readme/zh-Hant/h-support-adaptive.svg" alt="支持與交流"></picture>
 </p>
 
 <p align="center" id="support-card"><picture><source media="(max-width: 600px)" srcset="assets/readme/zh-Hant/review-support-header-mobile.svg"><img src="assets/readme/zh-Hant/review-support-header.svg" width="100%" align="top" alt="感謝使用！喜歡這個專案，歡迎點個星星支持，並追蹤以取得更多有趣專案。"></picture><br><a href="https://x.com/rexchen"><picture><source media="(max-width: 600px)" srcset="assets/readme/zh-Hant/review-support-0-mobile.svg"><img src="assets/readme/zh-Hant/review-support-0.svg" width="25%" align="top" alt="關注 X"></picture></a><a href="https://www.xiaohongshu.com/user/profile/68851211000000001d017489"><picture><source media="(max-width: 600px)" srcset="assets/readme/zh-Hant/review-support-1-mobile.svg"><img src="assets/readme/zh-Hant/review-support-1.svg" width="25%" align="top" alt="關注 Rednote"></picture></a><a href="https://t.me/rexchen26"><picture><source media="(max-width: 600px)" srcset="assets/readme/zh-Hant/review-support-2-mobile.svg"><img src="assets/readme/zh-Hant/review-support-2.svg" width="25%" align="top" alt="加入 TG 群"></picture></a><a href="https://rexchen.si"><picture><source media="(max-width: 600px)" srcset="assets/readme/zh-Hant/review-support-3-mobile.svg"><img src="assets/readme/zh-Hant/review-support-3.svg" width="25%" align="top" alt="前往 Website"></picture></a></p>
