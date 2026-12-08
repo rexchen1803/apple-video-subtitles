@@ -112,7 +112,7 @@ https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/main/surge/a
 <h3 align="center">Loon · プラグイン</h3>
 
 ```text
-https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/main/loon/apple-video-subtitles.plugin
+https://raw.githubusercontent.com/RayanceKing/apple-video-subtitles/loon/loon/apple-video-subtitles.lpx
 ```
 
 <p align="center"><img src="assets/readme/ja/divider.svg" alt=""></p>
