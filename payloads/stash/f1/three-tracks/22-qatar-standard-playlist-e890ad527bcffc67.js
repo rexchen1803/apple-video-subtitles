@@ -1,0 +1,175 @@
+(function(){
+function avsF1Tracks(request, done, handlers) {
+  const languages = {
+    tw: { code: "zh-Hant-TW", name: "繁體中文（台灣）" },
+    hk: { code: "yue-Hant-HK", name: "繁體粵語（香港）" },
+  };
+  const sidecar = /^https:\/\/hls-amt\.itunes\.apple\.com\/(?:__f1_(?:replay|race_in_30|highlights_8)_zh\/|__f1_qatar_live_preview\/zh\/)/;
+  const url = String(request.url || "");
+  const isSidecar = sidecar.test(url);
+  const selector = isSidecar && /(?:[?&])avsLang=([^&?#]*)$/.exec(url);
+  const locale = selector && Object.hasOwn(languages, selector[1]) ? selector[1] : null;
+  const selectorCount = isSidecar ? (url.match(/[?&]avsLang=/g) || []).length : 0;
+  if (selectorCount && (!locale || selectorCount !== 1)) return done({});
+  const upstream = locale ? Object.assign({}, request, {url:url.slice(0, selector.index)}) : request;
+  const isMaster = /^https:\/\/hls-amt\.itunes\.apple\.com\/(?:__f1_(?:replay|race_in_30|highlights_8)_master\/|__f1_qatar_live_preview\/master\.m3u8)/.test(url);
+  const isPlaylist = locale && /\/index\.m3u8(?:\?|$)/.test(url);
+  const uriFor = (uri, lang) => uri+(uri.includes("?") ? "&" : "?")+"avsLang="+lang;
+  const withLanguages = function (body) {
+    const output = [];
+    for (const line of body.split("\n")) {
+      output.push(line);
+      if (!line.startsWith("#EXT-X-MEDIA:TYPE=SUBTITLES,") || !line.includes('LANGUAGE="zh-Hans"')) continue;
+      const original = /\bURI="([^"]+)"/.exec(line);
+      if (!original || !sidecar.test(original[1])) continue;
+      for (const lang of Object.keys(languages)) {
+        const track=languages[lang];
+        let localized=line.replace('LANGUAGE="zh-Hans"', 'LANGUAGE="'+track.code+'"')
+          .replace(/\bNAME="简体中文([^"]*)"/, (_, suffix)=>'NAME="'+track.name+suffix.replaceAll("预览","預覽")+'"')
+          .replace(/\bSTABLE-RENDITION-ID="([^"]+)"/, (_, id)=>'STABLE-RENDITION-ID="'+id+'-'+lang+'"')
+          .replace(original[0], 'URI="'+uriFor(original[1],lang)+'"');
+        output.push(localized);
+      }
+    }
+    return output.join("\n");
+  };
+  const withSegments = function (body) {
+    return body.split("\n").map(line=>{
+      const trimmed=line.trim();
+      if (!sidecar.test(trimmed) || !/\/seg-\d+\.(?:webvtt|vtt)(?:\?|$)|\/slate\.webvtt(?:\?|$)/.test(trimmed)) return line;
+      return line.replace(trimmed,uriFor(trimmed,locale));
+    }).join("\n");
+  };
+  const result = function (value) {
+    if (!isMaster && !isPlaylist) return done(value);
+    const response=value && (value.response || value);
+    if (!response || typeof response.body!=="string" || !response.body.startsWith("#EXTM3U")) return done(value);
+    const payload=Object.assign({},response,{body:isMaster ? withLanguages(response.body) : withSegments(response.body)});
+    return done(value.response ? Object.assign({},value,{response:payload}) : payload);
+  };
+  return (locale && handlers[locale] ? handlers[locale] : handlers.hans)(upstream,result);
+}
+
+avsF1Tracks($request,$done,{hans:function($request,$done){
+// Surge request script for exact Chinese sidecar playlists. Synthetic VTT
+// segments are mapped by playlist ordinal to each SHA-bound candidate.
+const replayConfigs = {"qatar":{"eventId":"P1572286726_A1881705361","programId":"1572286726","assetId":"1881705361","revision":"f1qatar-6679bb251dec1b24","expectedSegments":209,"subtitleTracks":{"1572286726":"en_subtitles_V1"}}};
+
+const replaySlugPattern = Object.keys(replayConfigs).join("|");
+
+function requestConfig(value) {
+  try {
+    const url = new URL(value);
+    const match = url.pathname.match(new RegExp(`^/__f1_replay_zh/(${replaySlugPattern})/index\\.m3u8$`));
+    if (!match) return null;
+    const config = replayConfigs[match[1]];
+    if (match[1] === "azerbaijan" && (url.hostname.toLowerCase() !== "hls-amt.itunes.apple.com" || url.searchParams.get("rev") !== config.revision)) return null;
+    if (match[1] === "bahrain-malaysia" && (url.hostname.toLowerCase() !== "hls-amt.itunes.apple.com" || url.searchParams.get("rev") !== config.revision)) return null;
+    return { slug: match[1], ...config };
+  } catch (_) { return null; }
+}
+
+function queryValue(url, key) {
+  try { return new URL(url).searchParams.get(key) || ""; } catch (_) { return ""; }
+}
+
+function sourceUrl(value, config) {
+  try {
+    const url = new URL(value);
+    const exactSubscriptionStream =
+      /^play(?:-edge)?\.itunes\.apple\.com$/i.test(url.hostname) &&
+      url.pathname === "/WebObjects/MZPlayLocal.woa/hls/subscription/stream/playlist.m3u8";
+    const exactBinding =
+      ["a","mainAssetAdamId","p","cdn"].every(key => url.searchParams.getAll(key).length === 1) && url.searchParams.get("a") === config.assetId &&
+      url.searchParams.get("mainAssetAdamId") === config.assetId &&
+      (config.programIds || [config.programId]).includes(url.searchParams.get("p")) &&
+      /^(?:vod-ap-aoc|vod-fa-aoc|vod-ak-aoc)\.tv\.apple\.com$/i.test(url.searchParams.get("cdn") || "");
+    return url.protocol === "https:" && exactSubscriptionStream && exactBinding ? url.toString() : null;
+  } catch (_) { return null; }
+}
+
+function absoluteUrl(value, baseUrl) {
+  try { return new URL(value, baseUrl).toString(); } catch (_) { return value; }
+}
+
+function eventSegmentIndex(value, config, baseUrl) {
+  try {
+    const pathname = new URL(value).pathname;
+    let eventId = config.eventId;
+    let trackStem;
+    if (config.subtitleTracks) {
+      const programId = new URL(baseUrl).searchParams.get("p");
+      trackStem = config.subtitleTracks[programId];
+      if (!trackStem) return null;
+      eventId = `P${programId}_A${config.assetId}`;
+    }
+    const trackPattern = config.subtitleTracks ? trackStem : "en_subtitles_V\\d+";
+    const match = pathname.match(new RegExp(`/${eventId}_${trackPattern}-(\\d+)\\.webvtt$`));
+    return match ? Number(match[1]) : null;
+  } catch (_) { return null; }
+}
+
+function absoluteizeTagUris(line, baseUrl) {
+  return line.replace(/([A-Z0-9-]*URI)="([^"]+)"/g, (_, name, value) =>
+    `${name}="${absoluteUrl(value, baseUrl)}"`,
+  );
+}
+
+function injectPlaylist(body, baseUrl, config) {
+  if (typeof body !== "string" || !body.startsWith("#EXTM3U")) return null;
+  const lines = body.replace(/\r/g, "").split("\n");
+  const targetRows = lines.flatMap((line) => {
+    if (!line || line.startsWith("#")) return [];
+    const absolute = absoluteUrl(line, baseUrl);
+    const segmentIndex = eventSegmentIndex(absolute, config, baseUrl);
+    return segmentIndex === null ? [] : [{ absolute, segmentIndex }];
+  });
+  if (
+    targetRows.length !== config.expectedSegments ||
+    targetRows.some((row, position) => row.segmentIndex !== position)
+  ) return null;
+  let ordinal = 0;
+  const output = [];
+  for (const line of lines) {
+    if (!line) { output.push(line); continue; }
+    if (line.startsWith("#")) { output.push(absoluteizeTagUris(line, baseUrl)); continue; }
+    const absolute = absoluteUrl(line, baseUrl);
+    if (eventSegmentIndex(absolute, config, baseUrl) === null) { output.push(absolute); continue; }
+    ordinal += 1;
+    if (output.at(-1)?.startsWith("#EXT-X-BYTERANGE:")) output.pop();
+    const revisionQuery = config.slug === "qatar" ? `?rev=${config.revision}` : "";
+    output.push(`https://hls-amt.itunes.apple.com/__f1_replay_zh/${config.slug}/seg-${String(ordinal).padStart(3, "0")}.webvtt${revisionQuery}`);
+  }
+  return ordinal === config.expectedSegments ? output.join("\n") : null;
+}
+
+function upstreamHeaders() {
+  const output = {};
+  for (const [key, value] of Object.entries($request.headers || {})) {
+    if (!/^(?:host|content-length|accept-encoding|range)$/i.test(key)) output[key] = value;
+  }
+  return output;
+}
+
+function fail(status, body) {
+  $done({ response: { status, headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" }, body } });
+}
+
+const config = requestConfig($request.url);
+const upstream = config && sourceUrl(queryValue($request.url, "src"), config);
+if (!config || !upstream) {
+  fail(400, "Invalid F1 replay subtitle source");
+} else {
+  $httpClient.get({ url: upstream, headers: upstreamHeaders(), timeout: 10000 }, (error, response, data) => {
+    if (error || !response || Number(response.status) !== 200 || typeof data !== "string") {
+      fail(response ? Number(response.status) || 502 : 502, error || "F1 replay subtitle playlist fetch failed");
+      return;
+    }
+    const body = injectPlaylist(data, upstream, config);
+    if (!body) { fail(502, "Unexpected F1 replay subtitle playlist shape"); return; }
+    $done({ response: { status: 200, headers: { "Content-Type": "application/vnd.apple.mpegurl", "Cache-Control": "no-store, max-age=0", "Pragma": "no-cache", "Expires": "0" }, body } });
+  });
+}
+
+}});
+})();
