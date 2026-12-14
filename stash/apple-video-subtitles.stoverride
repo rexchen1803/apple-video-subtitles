@@ -1,5 +1,5 @@
 name: Apple TV 中文字幕
-desc: v261213a；Apple TV F1 和影视中文字幕，使用需开启 MitM 并安装、信任证书；GitHub：rexchen1803
+desc: v261215a；Apple TV F1 和影视中文字幕，使用需开启 MitM 并安装、信任证书；GitHub：rexchen1803
 icon: 'https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/main/assets/readme/apple-tv-module.png'
 
 http:
@@ -124,10 +124,6 @@ http:
       type: request
       require-body: false
       timeout: 30
-    - match: '^https?:\/\/hls-amt\.itunes\.apple\.com\/itunes-assets\/HLSSportsVodVideo\d+\/v4\/(?:[^\/]+\/)+(?:P1337486392_A1881724926|P1337522687_A1881777941|P1326620577_A1881763666|P1364568578_A1881733891|P1392837560_A1881753363|P1411825097_A1881742204|P1413846083_A1881690171|P1429344944_A1882150267|P1436852938_A1881739464|P1457248952_A1881786635)_es_subtitles_V2-\d+\.webvtt(?:\?.*)?$'
-      name: f1-race-commentary-fan-zh
-      type: response
-      require-body: true
     - match: '^https://hls-amt.itunes.apple.com/__apple_series_master/dts-s08e01/index.m3u8(?:\?.*)?$'
       name: series-dts-s08e01-master
       type: request
@@ -758,10 +754,7 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/6b7fc5e357992a04c5b0cc1a6f13084afb74c4ee/payloads/stash/f1/three-tracks/replay_track_master-8ecdc68f8b635f9b.js
     interval: 86400
   f1-replay-track-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/6b7fc5e357992a04c5b0cc1a6f13084afb74c4ee/payloads/stash/f1/three-tracks/replay_track_playlist-ad5a819ee000c9e7.js
-    interval: 86400
-  f1-race-commentary-fan-zh:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/9e7aa43bd9e1a4032d4bc780c353f8f4a6ef31bb/payloads/stash/f1/2026/2026-f1-race-commentary-fan-zh.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/874010e23d363d330b2956d49fe4acea435a8d04/payloads/stash/f1/three-tracks/replay_track_playlist-1cc03e9dce7769a1.js
     interval: 86400
   series-dts-s08e01-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/9e7aa43bd9e1a4032d4bc780c353f8f4a6ef31bb/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/master-dts-s08e01.js
@@ -941,7 +934,7 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/6b7fc5e357992a04c5b0cc1a6f13084afb74c4ee/payloads/stash/f1/three-tracks/replay_track_master-8ecdc68f8b635f9b.js
     interval: 86400
   f1-replay-us-formal-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/6b7fc5e357992a04c5b0cc1a6f13084afb74c4ee/payloads/stash/f1/three-tracks/replay_track_playlist-ad5a819ee000c9e7.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/874010e23d363d330b2956d49fe4acea435a8d04/payloads/stash/f1/three-tracks/replay_track_playlist-1cc03e9dce7769a1.js
     interval: 86400
   f1-replay-us-formal-vtt:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/6b7fc5e357992a04c5b0cc1a6f13084afb74c4ee/payloads/stash/f1/three-tracks/18-united-states-isolated-364b19326eeaac94-456fd5bdde2c340d.js
@@ -950,7 +943,7 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/6b7fc5e357992a04c5b0cc1a6f13084afb74c4ee/payloads/stash/f1/three-tracks/replay_track_master-8ecdc68f8b635f9b.js
     interval: 86400
   f1-replay-mx-formal-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/6b7fc5e357992a04c5b0cc1a6f13084afb74c4ee/payloads/stash/f1/three-tracks/replay_track_playlist-ad5a819ee000c9e7.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/874010e23d363d330b2956d49fe4acea435a8d04/payloads/stash/f1/three-tracks/replay_track_playlist-1cc03e9dce7769a1.js
     interval: 86400
   f1-replay-mx-formal-vtt:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/6b7fc5e357992a04c5b0cc1a6f13084afb74c4ee/payloads/stash/f1/three-tracks/19-mexico-isolated-40e4dcbadea2c43f-afde4f70a77aeb1f.js
@@ -959,7 +952,7 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/6b7fc5e357992a04c5b0cc1a6f13084afb74c4ee/payloads/stash/f1/three-tracks/replay_track_master-8ecdc68f8b635f9b.js
     interval: 86400
   f1-replay-sp-formal-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/6b7fc5e357992a04c5b0cc1a6f13084afb74c4ee/payloads/stash/f1/three-tracks/replay_track_playlist-ad5a819ee000c9e7.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/874010e23d363d330b2956d49fe4acea435a8d04/payloads/stash/f1/three-tracks/replay_track_playlist-1cc03e9dce7769a1.js
     interval: 86400
   f1-replay-sp-formal-vtt:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/6b7fc5e357992a04c5b0cc1a6f13084afb74c4ee/payloads/stash/f1/three-tracks/20-sao-paulo-isolated-e5ab356dea8386bc-1b45776117f8dcd2.js
