@@ -1,5 +1,5 @@
 name: Apple TV 中文字幕
-desc: v261221a；Apple TV F1 和影视中文字幕，使用需开启 MitM 并安装、信任证书；GitHub：rexchen1803
+desc: v261222a；Apple TV F1 和影视中文字幕，使用需开启 MitM 并安装、信任证书；GitHub：rexchen1803
 icon: 'https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/main/assets/readme/apple-tv-module.png'
 
 http:
@@ -14,6 +14,7 @@ http:
     - vod-ap-amt.tv.apple.com
     - vod-fa-amt.tv.apple.com
     - vod-ak-amt.tv.apple.com
+    - ott-video-fer-cf.formula1.com
   url-rewrite:
     - ^https?:\/\/play-cdn\.itunes\.apple\.com https://play.itunes.apple.com transparent
     - ^https?:\/\/play-edge-cdn\.itunes\.apple\.com https://play-edge.itunes.apple.com transparent
@@ -745,6 +746,17 @@ http:
       type: request
       require-body: false
       timeout: 30
+    - match: '^https:\/\/ott-video-fer-cf\.formula1\.com\/(?!__f1tv_zh__\/)[^?#]*\.m3u8(?:[?#]|$)'
+      name: F1TV.Classics.Master
+      type: response
+      require-body: true
+      timeout: 30
+      max-size: 2097152
+    - match: '^https:\/\/ott-video-fer-cf\.formula1\.com\/__f1tv_zh__\/1000004712\/63d1f9fbda2d-v5\/(?:index\.m3u8|segments\/\d{6}\.vtt)(?:\?.*)?$'
+      name: F1TV.2021.22-abu-dhabi.Subtitles
+      type: request
+      require-body: false
+      timeout: 30
 
 script-providers:
   apple-tv-playback-host-workaround:
@@ -1181,4 +1193,10 @@ script-providers:
     interval: 86400
   f1-highlights-8-vtt-3:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/6b7fc5e357992a04c5b0cc1a6f13084afb74c4ee/payloads/stash/f1/three-tracks/track-3-6944f166cf6943d5.js
+    interval: 86400
+  F1TV.Classics.Master:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/e87f0eb1653469d2ec512d086ddc0aeff9711a96/payloads/stash/f1tv/runtime/master-f9177c3e00a7e8ef.js
+    interval: 86400
+  F1TV.2021.22-abu-dhabi.Subtitles:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/e87f0eb1653469d2ec512d086ddc0aeff9711a96/payloads/stash/f1tv/2021/22-abu-dhabi/subtitles-d536629b9f1075d6.js
     interval: 86400
