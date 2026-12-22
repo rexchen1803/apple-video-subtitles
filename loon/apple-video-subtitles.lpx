@@ -1,5 +1,5 @@
 #!name = Apple TV 中文字幕
-#!desc = v261221a；Apple TV F1 和影视中文字幕，使用需开启 MitM 并安装、信任证书；GitHub：rexchen1803
+#!desc = v261222a；Apple TV F1 和影视中文字幕，使用需开启 MitM 并安装、信任证书；GitHub：rexchen1803
 #!icon = https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/main/assets/readme/apple-tv-module.png
 #!author = Rex Chen
 #!homepage = https://github.com/rexchen1803/apple-video-subtitles
@@ -180,6 +180,8 @@ http-request ^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_race_in_30_zh\/(?:23-a
 http-request ^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_race_in_30_zh\/(?:23-abu-dhabi|01-australia|02-china)\/(?:slate|seg-\d{3})\.webvtt(?:\?.*)?$ script-path=https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/6b7fc5e357992a04c5b0cc1a6f13084afb74c4ee/payloads/loon/f1/three-tracks/track-5-2ea3feda683169cc3db6-5f60bb7303237d9c-4e6611db52fb7fa2.js,tag=f1-race-in-30-vtt-5,requires-body=false,timeout=30,enable=true
 http-request ^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_highlights_8_zh\/(?:23-abu-dhabi)\/index\.m3u8(?:\?.*)?$ script-path=https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/6b7fc5e357992a04c5b0cc1a6f13084afb74c4ee/payloads/loon/f1/three-tracks/track-3-c7e8492e4145b40ccd58-6944f166cf6943d5.js,tag=f1-highlights-8-playlist-3,requires-body=false,timeout=30,enable=true
 http-request ^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_highlights_8_zh\/(?:23-abu-dhabi)\/(?:slate|seg-\d{3})\.webvtt(?:\?.*)?$ script-path=https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/6b7fc5e357992a04c5b0cc1a6f13084afb74c4ee/payloads/loon/f1/three-tracks/track-3-c7e8492e4145b40ccd58-6944f166cf6943d5.js,tag=f1-highlights-8-vtt-3,requires-body=false,timeout=30,enable=true
+http-response ^https:\/\/ott-video-fer-cf\.formula1\.com\/(?!__f1tv_zh__\/)[^?#]*\.m3u8(?:[?#]|$) script-path=https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/e87f0eb1653469d2ec512d086ddc0aeff9711a96/payloads/loon/f1tv/runtime/master-f9177c3e00a7e8ef.js,tag=F1TV.Classics.Master,requires-body=true,timeout=30,enable=true
+http-request ^https:\/\/ott-video-fer-cf\.formula1\.com\/__f1tv_zh__\/1000004712\/63d1f9fbda2d-v5\/(?:index\.m3u8|segments\/\d{6}\.vtt)(?:\?.*)?$ script-path=https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/e87f0eb1653469d2ec512d086ddc0aeff9711a96/payloads/loon/f1tv/2021/22-abu-dhabi/subtitles-d536629b9f1075d6.js,tag=F1TV.2021.22-abu-dhabi.Subtitles,requires-body=false,timeout=30,enable=true
 
 [MitM]
-hostname = hls-amt.itunes.apple.com, uts-api.itunes.apple.com, vod-ap-amt.tv.apple.com, vod-fa-amt.tv.apple.com, vod-ak-amt.tv.apple.com
+hostname = hls-amt.itunes.apple.com, uts-api.itunes.apple.com, vod-ap-amt.tv.apple.com, vod-fa-amt.tv.apple.com, vod-ak-amt.tv.apple.com, ott-video-fer-cf.formula1.com
