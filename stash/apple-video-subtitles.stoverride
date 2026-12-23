@@ -1,5 +1,5 @@
 name: Apple TV 中文字幕
-desc: v261223a；Apple TV F1 和影视中文字幕，使用需开启 MitM 并安装、信任证书；GitHub：rexchen1803
+desc: v261223b；Apple TV F1 和影视中文字幕，使用需开启 MitM 并安装、信任证书；GitHub：rexchen1803
 icon: 'https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/main/assets/readme/apple-tv-module.png'
 
 http:
@@ -752,7 +752,7 @@ http:
       require-body: true
       timeout: 30
       max-size: 2097152
-    - match: '^https:\/\/ott-video-fer-cf\.formula1\.com\/__f1tv_zh__\/1000004712\/ab5faf815475-v9\/(?:index\.m3u8|segments\/\d{6}\.vtt)(?:\?.*)?$'
+    - match: '^https:\/\/ott-video-fer-cf\.formula1\.com\/__f1tv_zh__\/1000004712\/(?:ab5faf815475-v9|zh-Hant-TW-1ba780d5d70e|yue-Hant-HK-732d2a8e8c21)\/(?:index\.m3u8|segments\/\d{6}\.vtt)(?:\?.*)?$'
       name: F1TV.2021.22-abu-dhabi.Subtitles
       type: request
       require-body: false
@@ -1195,8 +1195,8 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/6b7fc5e357992a04c5b0cc1a6f13084afb74c4ee/payloads/stash/f1/three-tracks/track-3-6944f166cf6943d5.js
     interval: 86400
   F1TV.Classics.Master:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/cf02cdadcf94e7a570d6dd5c9eaf880d851d124c/payloads/stash/f1tv/runtime/master-1850871d5333f113.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/8adccc0b0a0119365e909e03d062b488925cb74f/payloads/stash/f1tv/runtime/master-9612c4ac13506bae.js
     interval: 86400
   F1TV.2021.22-abu-dhabi.Subtitles:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/cf02cdadcf94e7a570d6dd5c9eaf880d851d124c/payloads/stash/f1tv/2021/22-abu-dhabi/subtitles-8f828c6d911c3cc0.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/8adccc0b0a0119365e909e03d062b488925cb74f/payloads/stash/f1tv/2021/22-abu-dhabi/subtitles-a5bb3e861def0e1f.js
     interval: 86400
