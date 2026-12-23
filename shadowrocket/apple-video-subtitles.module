@@ -1,5 +1,5 @@
 #!name=Apple TV 中文字幕
-#!desc=v261222a；Apple TV F1 和影视中文字幕，使用需开启 MitM 并安装、信任证书；GitHub：rexchen1803
+#!desc=v261223a；Apple TV F1 和影视中文字幕，使用需开启 MitM 并安装、信任证书；GitHub：rexchen1803
 
 [URL Rewrite]
 ^https?:\/\/play-cdn\.itunes\.apple\.com https://play.itunes.apple.com header
@@ -153,8 +153,8 @@ f1-race-in-30-playlist-5 = type=http-request,engine=webview,pattern=^https:\/\/h
 f1-race-in-30-vtt-5 = type=http-request,engine=webview,pattern=^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_race_in_30_zh\/(?:23-abu-dhabi|01-australia|02-china)\/(?:slate|seg-\d{3})\.webvtt(?:\?.*)?$,requires-body=0,timeout=30,script-path=https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/6b7fc5e357992a04c5b0cc1a6f13084afb74c4ee/payloads/shadowrocket/f1/three-tracks/track-5-5f60bb7303237d9c-4e6611db52fb7fa2.js
 f1-highlights-8-playlist-3 = type=http-request,engine=webview,pattern=^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_highlights_8_zh\/(?:23-abu-dhabi)\/index\.m3u8(?:\?.*)?$,requires-body=0,timeout=30,script-path=https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/6b7fc5e357992a04c5b0cc1a6f13084afb74c4ee/payloads/shadowrocket/f1/three-tracks/track-3-6944f166cf6943d5.js
 f1-highlights-8-vtt-3 = type=http-request,engine=webview,pattern=^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_highlights_8_zh\/(?:23-abu-dhabi)\/(?:slate|seg-\d{3})\.webvtt(?:\?.*)?$,requires-body=0,timeout=30,script-path=https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/6b7fc5e357992a04c5b0cc1a6f13084afb74c4ee/payloads/shadowrocket/f1/three-tracks/track-3-6944f166cf6943d5.js
-F1TV.Classics.Master = type=http-response,engine=webview,pattern=^https:\/\/ott-video-fer-cf\.formula1\.com\/(?!__f1tv_zh__\/)[^?#]*\.m3u8(?:[?#]|$),requires-body=1,max-size=2097152,timeout=30,script-path=https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/e87f0eb1653469d2ec512d086ddc0aeff9711a96/payloads/shadowrocket/f1tv/runtime/master-f9177c3e00a7e8ef.js
-F1TV.2021.22-abu-dhabi.Subtitles = type=http-request,engine=webview,pattern=^https:\/\/ott-video-fer-cf\.formula1\.com\/__f1tv_zh__\/1000004712\/63d1f9fbda2d-v5\/(?:index\.m3u8|segments\/\d{6}\.vtt)(?:\?.*)?$,requires-body=0,timeout=30,script-path=https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/e87f0eb1653469d2ec512d086ddc0aeff9711a96/payloads/shadowrocket/f1tv/2021/22-abu-dhabi/subtitles-d536629b9f1075d6.js
+F1TV.Classics.Master = type=http-response,engine=webview,pattern=^https:\/\/ott-video-fer-cf\.formula1\.com\/(?!__f1tv_zh__\/)[^?#]*\.m3u8(?:[?#]|$),requires-body=1,max-size=2097152,timeout=30,script-path=https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/cf02cdadcf94e7a570d6dd5c9eaf880d851d124c/payloads/shadowrocket/f1tv/runtime/master-1850871d5333f113.js
+F1TV.2021.22-abu-dhabi.Subtitles = type=http-request,engine=webview,pattern=^https:\/\/ott-video-fer-cf\.formula1\.com\/__f1tv_zh__\/1000004712\/ab5faf815475-v9\/(?:index\.m3u8|segments\/\d{6}\.vtt)(?:\?.*)?$,requires-body=0,timeout=30,script-path=https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/cf02cdadcf94e7a570d6dd5c9eaf880d851d124c/payloads/shadowrocket/f1tv/2021/22-abu-dhabi/subtitles-8f828c6d911c3cc0.js
 
 
 [MITM]
