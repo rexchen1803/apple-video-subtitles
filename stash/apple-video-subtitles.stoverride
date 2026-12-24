@@ -1,5 +1,5 @@
 name: Apple 中文字幕
-desc: v261224a；为 Apple 设备提供 F1 和电影字幕支持｜ats.rexchen.si
+desc: v261225a；为 Apple 设备提供 F1 和电影字幕支持｜ats.rexchen.si
 icon: 'https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/main/assets/readme/apple-tv-module.png'
 
 http:
@@ -715,7 +715,7 @@ http:
 
 script-providers:
   apple-tv-playback-host-workaround:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d6acb019ecc158d8e24a11600a61561d2e6fa00e/payloads/stash/f1/three-tracks/23-abu-dhabi-standard-uts-87594280a33ff593.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/3540807782ca8497ff4cd594b0f5e4714197138d/payloads/stash/f1/three-tracks/23-abu-dhabi-standard-uts-6725ec32bc4afb04.js
     interval: 86400
   f1-replay-track-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/6b7fc5e357992a04c5b0cc1a6f13084afb74c4ee/payloads/stash/f1/three-tracks/replay_track_master-8ecdc68f8b635f9b.js
@@ -1084,13 +1084,13 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/8adccc0b0a0119365e909e03d062b488925cb74f/payloads/stash/f1tv/2021/22-abu-dhabi/subtitles-a5bb3e861def0e1f.js
     interval: 86400
   AppleTV.Movie.2004-spider-man-2.SafeBridgeFull.Master.request:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d6acb019ecc158d8e24a11600a61561d2e6fa00e/payloads/stash/movies/2004-spider-man-2/manifest.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/3540807782ca8497ff4cd594b0f5e4714197138d/payloads/stash/movies/2004-spider-man-2/manifest-b9bfd813434d6b3a.js
     interval: 86400
   AppleTV.Movie.2004-spider-man-2.SafeBridgeFull.Playlist.request:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d6acb019ecc158d8e24a11600a61561d2e6fa00e/payloads/stash/movies/2004-spider-man-2/playlist.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/3540807782ca8497ff4cd594b0f5e4714197138d/payloads/stash/movies/2004-spider-man-2/playlist-146eef541e02121b.js
     interval: 86400
   AppleTV.Movie.2004-spider-man-2.SafeBridgeFull.VTT.request:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d6acb019ecc158d8e24a11600a61561d2e6fa00e/payloads/stash/movies/2004-spider-man-2/subtitle.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/3540807782ca8497ff4cd594b0f5e4714197138d/payloads/stash/movies/2004-spider-man-2/subtitle-16d50a7324d956b3.js
     interval: 86400
   AppleTV.Movie.2003-the-italian-job.SafeBridgeFull.Master.request:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d6acb019ecc158d8e24a11600a61561d2e6fa00e/payloads/stash/movies/2003-the-italian-job/manifest.js
@@ -1102,13 +1102,13 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d6acb019ecc158d8e24a11600a61561d2e6fa00e/payloads/stash/movies/2003-the-italian-job/subtitle.js
     interval: 86400
   AppleTV.Movie.2006-the-prestige.SafeBridgeFull.Master.request:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d6acb019ecc158d8e24a11600a61561d2e6fa00e/payloads/stash/movies/2006-the-prestige/manifest.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/3540807782ca8497ff4cd594b0f5e4714197138d/payloads/stash/movies/2006-the-prestige/manifest-2eed0e1fccc88fbd.js
     interval: 86400
   AppleTV.Movie.2006-the-prestige.SafeBridgeFull.Playlist.request:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d6acb019ecc158d8e24a11600a61561d2e6fa00e/payloads/stash/movies/2006-the-prestige/playlist.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/3540807782ca8497ff4cd594b0f5e4714197138d/payloads/stash/movies/2006-the-prestige/playlist-19552477cc5f29ab.js
     interval: 86400
   AppleTV.Movie.2006-the-prestige.SafeBridgeFull.VTT.request:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d6acb019ecc158d8e24a11600a61561d2e6fa00e/payloads/stash/movies/2006-the-prestige/subtitle.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/3540807782ca8497ff4cd594b0f5e4714197138d/payloads/stash/movies/2006-the-prestige/subtitle-6fd88c6780182918.js
     interval: 86400
   AppleTV.Movie.2017-blade-runner-2049.SafeBridgeFull.Master.request:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d6acb019ecc158d8e24a11600a61561d2e6fa00e/payloads/stash/movies/2017-blade-runner-2049/manifest.js
