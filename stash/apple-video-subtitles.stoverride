@@ -1,5 +1,5 @@
-name: Apple TV 中文字幕
-desc: v261223b；Apple TV F1 和影视中文字幕，使用需开启 MitM 并安装、信任证书；GitHub：rexchen1803
+name: Apple 中文字幕
+desc: v261224a；为 Apple 设备提供 F1 和电影字幕支持｜ats.rexchen.si
 icon: 'https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/main/assets/readme/apple-tv-module.png'
 
 http:
@@ -122,126 +122,6 @@ http:
       timeout: 30
     - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__f1_replay_zh\/(?:australia|china|japan|miami|canada|monaco|barcelona-catalunya|austria|great-britain|belgium|hungary|netherlands|spain|azerbaijan|bahrain-malaysia|singapore)\/index\.m3u8(?:\?.*)?$'
       name: f1-replay-track-playlist
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https://hls-amt.itunes.apple.com/__apple_series_master/dts-s08e01/index.m3u8(?:\?.*)?$'
-      name: series-dts-s08e01-master
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https://hls-amt.itunes.apple.com/__apple_series_zh/dts-s08e01/index.m3u8(?:\?.*)?$'
-      name: series-dts-s08e01-playlist
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https://hls-amt.itunes.apple.com/__apple_series_zh/dts-s08e01/seg-\d+.webvtt(?:\?.*)?$'
-      name: series-dts-s08e01-vtt
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https://hls-amt.itunes.apple.com/__apple_series_master/dts-s08e02/index.m3u8(?:\?.*)?$'
-      name: series-dts-s08e02-master
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https://hls-amt.itunes.apple.com/__apple_series_zh/dts-s08e02/index.m3u8(?:\?.*)?$'
-      name: series-dts-s08e02-playlist
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https://hls-amt.itunes.apple.com/__apple_series_zh/dts-s08e02/seg-\d+.webvtt(?:\?.*)?$'
-      name: series-dts-s08e02-vtt
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https://hls-amt.itunes.apple.com/__apple_series_master/dts-s08e03/index.m3u8(?:\?.*)?$'
-      name: series-dts-s08e03-master
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https://hls-amt.itunes.apple.com/__apple_series_zh/dts-s08e03/index.m3u8(?:\?.*)?$'
-      name: series-dts-s08e03-playlist
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https://hls-amt.itunes.apple.com/__apple_series_zh/dts-s08e03/seg-\d+.webvtt(?:\?.*)?$'
-      name: series-dts-s08e03-vtt
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https://hls-amt.itunes.apple.com/__apple_series_master/dts-s08e04/index.m3u8(?:\?.*)?$'
-      name: series-dts-s08e04-master
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https://hls-amt.itunes.apple.com/__apple_series_zh/dts-s08e04/index.m3u8(?:\?.*)?$'
-      name: series-dts-s08e04-playlist
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https://hls-amt.itunes.apple.com/__apple_series_zh/dts-s08e04/seg-\d+.webvtt(?:\?.*)?$'
-      name: series-dts-s08e04-vtt
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https://hls-amt.itunes.apple.com/__apple_series_master/dts-s08e05/index.m3u8(?:\?.*)?$'
-      name: series-dts-s08e05-master
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https://hls-amt.itunes.apple.com/__apple_series_zh/dts-s08e05/index.m3u8(?:\?.*)?$'
-      name: series-dts-s08e05-playlist
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https://hls-amt.itunes.apple.com/__apple_series_zh/dts-s08e05/seg-\d+.webvtt(?:\?.*)?$'
-      name: series-dts-s08e05-vtt
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https://hls-amt.itunes.apple.com/__apple_series_master/dts-s08e06/index.m3u8(?:\?.*)?$'
-      name: series-dts-s08e06-master
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https://hls-amt.itunes.apple.com/__apple_series_zh/dts-s08e06/index.m3u8(?:\?.*)?$'
-      name: series-dts-s08e06-playlist
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https://hls-amt.itunes.apple.com/__apple_series_zh/dts-s08e06/seg-\d+.webvtt(?:\?.*)?$'
-      name: series-dts-s08e06-vtt
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https://hls-amt.itunes.apple.com/__apple_series_master/dts-s08e07/index.m3u8(?:\?.*)?$'
-      name: series-dts-s08e07-master
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https://hls-amt.itunes.apple.com/__apple_series_zh/dts-s08e07/index.m3u8(?:\?.*)?$'
-      name: series-dts-s08e07-playlist
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https://hls-amt.itunes.apple.com/__apple_series_zh/dts-s08e07/seg-\d+.webvtt(?:\?.*)?$'
-      name: series-dts-s08e07-vtt
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https://hls-amt.itunes.apple.com/__apple_series_master/dts-s08e08/index.m3u8(?:\?.*)?$'
-      name: series-dts-s08e08-master
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https://hls-amt.itunes.apple.com/__apple_series_zh/dts-s08e08/index.m3u8(?:\?.*)?$'
-      name: series-dts-s08e08-playlist
-      type: request
-      require-body: false
-      timeout: 30
-    - match: '^https://hls-amt.itunes.apple.com/__apple_series_zh/dts-s08e08/seg-\d+.webvtt(?:\?.*)?$'
-      name: series-dts-s08e08-vtt
       type: request
       require-body: false
       timeout: 30
@@ -757,88 +637,91 @@ http:
       type: request
       require-body: false
       timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/2004-spider-man-2\/index\.m3u8(?:\?.*)?$'
+      name: AppleTV.Movie.2004-spider-man-2.SafeBridgeFull.Master.request
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2004-spider-man-2\/index\.m3u8(?:\?.*)?$'
+      name: AppleTV.Movie.2004-spider-man-2.SafeBridgeFull.Playlist.request
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2004-spider-man-2\/full\.webvtt(?:\?.*)?$'
+      name: AppleTV.Movie.2004-spider-man-2.SafeBridgeFull.VTT.request
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/2003-the-italian-job\/index\.m3u8(?:\?.*)?$'
+      name: AppleTV.Movie.2003-the-italian-job.SafeBridgeFull.Master.request
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2003-the-italian-job\/index\.m3u8(?:\?.*)?$'
+      name: AppleTV.Movie.2003-the-italian-job.SafeBridgeFull.Playlist.request
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2003-the-italian-job\/full\.webvtt(?:\?.*)?$'
+      name: AppleTV.Movie.2003-the-italian-job.SafeBridgeFull.VTT.request
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/2006-the-prestige\/index\.m3u8(?:\?.*)?$'
+      name: AppleTV.Movie.2006-the-prestige.SafeBridgeFull.Master.request
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2006-the-prestige\/index\.m3u8(?:\?.*)?$'
+      name: AppleTV.Movie.2006-the-prestige.SafeBridgeFull.Playlist.request
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2006-the-prestige\/full\.webvtt(?:\?.*)?$'
+      name: AppleTV.Movie.2006-the-prestige.SafeBridgeFull.VTT.request
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/2017-blade-runner-2049\/index\.m3u8(?:\?.*)?$'
+      name: AppleTV.Movie.2017-blade-runner-2049.SafeBridgeFull.Master.request
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2017-blade-runner-2049\/index\.m3u8(?:\?.*)?$'
+      name: AppleTV.Movie.2017-blade-runner-2049.SafeBridgeFull.Playlist.request
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2017-blade-runner-2049\/full\.webvtt(?:\?.*)?$'
+      name: AppleTV.Movie.2017-blade-runner-2049.SafeBridgeFull.VTT.request
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_master\/2023-godzilla-minus-one\/index\.m3u8(?:\?.*)?$'
+      name: AppleTV.Movie.2023-godzilla-minus-one.SafeBridgeFull.Master.request
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2023-godzilla-minus-one\/index\.m3u8(?:\?.*)?$'
+      name: AppleTV.Movie.2023-godzilla-minus-one.SafeBridgeFull.Playlist.request
+      type: request
+      require-body: false
+      timeout: 30
+    - match: '^https:\/\/hls-amt\.itunes\.apple\.com\/__apple_movie_zh\/2023-godzilla-minus-one\/full\.webvtt(?:\?.*)?$'
+      name: AppleTV.Movie.2023-godzilla-minus-one.SafeBridgeFull.VTT.request
+      type: request
+      require-body: false
+      timeout: 30
 
 script-providers:
   apple-tv-playback-host-workaround:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/70a25d1ca6969831b003df56e77cf39b9c3e488e/payloads/stash/f1/three-tracks/23-abu-dhabi-standard-uts-f73c6d5cf1f1b43c.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d6acb019ecc158d8e24a11600a61561d2e6fa00e/payloads/stash/f1/three-tracks/23-abu-dhabi-standard-uts-87594280a33ff593.js
     interval: 86400
   f1-replay-track-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/6b7fc5e357992a04c5b0cc1a6f13084afb74c4ee/payloads/stash/f1/three-tracks/replay_track_master-8ecdc68f8b635f9b.js
     interval: 86400
   f1-replay-track-playlist:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/70a25d1ca6969831b003df56e77cf39b9c3e488e/payloads/stash/f1/three-tracks/replay_track_playlist-e5b9d980efb4400e.js
-    interval: 86400
-  series-dts-s08e01-master:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/9e7aa43bd9e1a4032d4bc780c353f8f4a6ef31bb/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/master-dts-s08e01.js
-    interval: 86400
-  series-dts-s08e01-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/9e7aa43bd9e1a4032d4bc780c353f8f4a6ef31bb/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/playlist-dts-s08e01.js
-    interval: 86400
-  series-dts-s08e01-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/9e7aa43bd9e1a4032d4bc780c353f8f4a6ef31bb/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/vtt-dts-s08e01.js
-    interval: 86400
-  series-dts-s08e02-master:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/9e7aa43bd9e1a4032d4bc780c353f8f4a6ef31bb/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/master-dts-s08e02.js
-    interval: 86400
-  series-dts-s08e02-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/9e7aa43bd9e1a4032d4bc780c353f8f4a6ef31bb/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/playlist-dts-s08e02.js
-    interval: 86400
-  series-dts-s08e02-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/9e7aa43bd9e1a4032d4bc780c353f8f4a6ef31bb/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/vtt-dts-s08e02.js
-    interval: 86400
-  series-dts-s08e03-master:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/9e7aa43bd9e1a4032d4bc780c353f8f4a6ef31bb/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/master-dts-s08e03.js
-    interval: 86400
-  series-dts-s08e03-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/9e7aa43bd9e1a4032d4bc780c353f8f4a6ef31bb/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/playlist-dts-s08e03.js
-    interval: 86400
-  series-dts-s08e03-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/9e7aa43bd9e1a4032d4bc780c353f8f4a6ef31bb/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/vtt-dts-s08e03.js
-    interval: 86400
-  series-dts-s08e04-master:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/9e7aa43bd9e1a4032d4bc780c353f8f4a6ef31bb/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/master-dts-s08e04.js
-    interval: 86400
-  series-dts-s08e04-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/9e7aa43bd9e1a4032d4bc780c353f8f4a6ef31bb/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/playlist-dts-s08e04.js
-    interval: 86400
-  series-dts-s08e04-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/9e7aa43bd9e1a4032d4bc780c353f8f4a6ef31bb/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/vtt-dts-s08e04.js
-    interval: 86400
-  series-dts-s08e05-master:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/9e7aa43bd9e1a4032d4bc780c353f8f4a6ef31bb/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/master-dts-s08e05.js
-    interval: 86400
-  series-dts-s08e05-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/9e7aa43bd9e1a4032d4bc780c353f8f4a6ef31bb/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/playlist-dts-s08e05.js
-    interval: 86400
-  series-dts-s08e05-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/9e7aa43bd9e1a4032d4bc780c353f8f4a6ef31bb/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/vtt-dts-s08e05.js
-    interval: 86400
-  series-dts-s08e06-master:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/9e7aa43bd9e1a4032d4bc780c353f8f4a6ef31bb/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/master-dts-s08e06.js
-    interval: 86400
-  series-dts-s08e06-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/9e7aa43bd9e1a4032d4bc780c353f8f4a6ef31bb/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/playlist-dts-s08e06.js
-    interval: 86400
-  series-dts-s08e06-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/9e7aa43bd9e1a4032d4bc780c353f8f4a6ef31bb/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/vtt-dts-s08e06.js
-    interval: 86400
-  series-dts-s08e07-master:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/9e7aa43bd9e1a4032d4bc780c353f8f4a6ef31bb/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/master-dts-s08e07.js
-    interval: 86400
-  series-dts-s08e07-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/9e7aa43bd9e1a4032d4bc780c353f8f4a6ef31bb/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/playlist-dts-s08e07.js
-    interval: 86400
-  series-dts-s08e07-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/9e7aa43bd9e1a4032d4bc780c353f8f4a6ef31bb/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/vtt-dts-s08e07.js
-    interval: 86400
-  series-dts-s08e08-master:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/9e7aa43bd9e1a4032d4bc780c353f8f4a6ef31bb/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/master-dts-s08e08.js
-    interval: 86400
-  series-dts-s08e08-playlist:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/9e7aa43bd9e1a4032d4bc780c353f8f4a6ef31bb/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/playlist-dts-s08e08.js
-    interval: 86400
-  series-dts-s08e08-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/9e7aa43bd9e1a4032d4bc780c353f8f4a6ef31bb/payloads/stash/series/2019-formula-1-drive-to-survive/season-08/vtt-dts-s08e08.js
     interval: 86400
   movie-1995-12-monkeys-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/47a57bf995bfd590e834f13ef9bec2748381266f/payloads/stash/movies/1995-12-monkeys/manifest.js
@@ -1199,4 +1082,49 @@ script-providers:
     interval: 86400
   F1TV.2021.22-abu-dhabi.Subtitles:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/8adccc0b0a0119365e909e03d062b488925cb74f/payloads/stash/f1tv/2021/22-abu-dhabi/subtitles-a5bb3e861def0e1f.js
+    interval: 86400
+  AppleTV.Movie.2004-spider-man-2.SafeBridgeFull.Master.request:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d6acb019ecc158d8e24a11600a61561d2e6fa00e/payloads/stash/movies/2004-spider-man-2/manifest.js
+    interval: 86400
+  AppleTV.Movie.2004-spider-man-2.SafeBridgeFull.Playlist.request:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d6acb019ecc158d8e24a11600a61561d2e6fa00e/payloads/stash/movies/2004-spider-man-2/playlist.js
+    interval: 86400
+  AppleTV.Movie.2004-spider-man-2.SafeBridgeFull.VTT.request:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d6acb019ecc158d8e24a11600a61561d2e6fa00e/payloads/stash/movies/2004-spider-man-2/subtitle.js
+    interval: 86400
+  AppleTV.Movie.2003-the-italian-job.SafeBridgeFull.Master.request:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d6acb019ecc158d8e24a11600a61561d2e6fa00e/payloads/stash/movies/2003-the-italian-job/manifest.js
+    interval: 86400
+  AppleTV.Movie.2003-the-italian-job.SafeBridgeFull.Playlist.request:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d6acb019ecc158d8e24a11600a61561d2e6fa00e/payloads/stash/movies/2003-the-italian-job/playlist.js
+    interval: 86400
+  AppleTV.Movie.2003-the-italian-job.SafeBridgeFull.VTT.request:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d6acb019ecc158d8e24a11600a61561d2e6fa00e/payloads/stash/movies/2003-the-italian-job/subtitle.js
+    interval: 86400
+  AppleTV.Movie.2006-the-prestige.SafeBridgeFull.Master.request:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d6acb019ecc158d8e24a11600a61561d2e6fa00e/payloads/stash/movies/2006-the-prestige/manifest.js
+    interval: 86400
+  AppleTV.Movie.2006-the-prestige.SafeBridgeFull.Playlist.request:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d6acb019ecc158d8e24a11600a61561d2e6fa00e/payloads/stash/movies/2006-the-prestige/playlist.js
+    interval: 86400
+  AppleTV.Movie.2006-the-prestige.SafeBridgeFull.VTT.request:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d6acb019ecc158d8e24a11600a61561d2e6fa00e/payloads/stash/movies/2006-the-prestige/subtitle.js
+    interval: 86400
+  AppleTV.Movie.2017-blade-runner-2049.SafeBridgeFull.Master.request:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d6acb019ecc158d8e24a11600a61561d2e6fa00e/payloads/stash/movies/2017-blade-runner-2049/manifest.js
+    interval: 86400
+  AppleTV.Movie.2017-blade-runner-2049.SafeBridgeFull.Playlist.request:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d6acb019ecc158d8e24a11600a61561d2e6fa00e/payloads/stash/movies/2017-blade-runner-2049/playlist.js
+    interval: 86400
+  AppleTV.Movie.2017-blade-runner-2049.SafeBridgeFull.VTT.request:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d6acb019ecc158d8e24a11600a61561d2e6fa00e/payloads/stash/movies/2017-blade-runner-2049/subtitle.js
+    interval: 86400
+  AppleTV.Movie.2023-godzilla-minus-one.SafeBridgeFull.Master.request:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d6acb019ecc158d8e24a11600a61561d2e6fa00e/payloads/stash/movies/2023-godzilla-minus-one/manifest.js
+    interval: 86400
+  AppleTV.Movie.2023-godzilla-minus-one.SafeBridgeFull.Playlist.request:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d6acb019ecc158d8e24a11600a61561d2e6fa00e/payloads/stash/movies/2023-godzilla-minus-one/playlist.js
+    interval: 86400
+  AppleTV.Movie.2023-godzilla-minus-one.SafeBridgeFull.VTT.request:
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d6acb019ecc158d8e24a11600a61561d2e6fa00e/payloads/stash/movies/2023-godzilla-minus-one/subtitle.js
     interval: 86400
