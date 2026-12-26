@@ -1,5 +1,5 @@
 name: Apple 中文字幕
-desc: v261225a；为 Apple 设备提供 F1 和电影字幕支持｜ats.rexchen.si
+desc: v261226a；为 Apple 设备提供 F1 和电影字幕支持｜ats.rexchen.si
 icon: 'https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/main/assets/readme/apple-tv-module.png'
 
 http:
@@ -715,7 +715,7 @@ http:
 
 script-providers:
   apple-tv-playback-host-workaround:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/3540807782ca8497ff4cd594b0f5e4714197138d/payloads/stash/f1/three-tracks/23-abu-dhabi-standard-uts-6725ec32bc4afb04.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c0ba65cb684de5bc72894e1ff79035945bf9e96e/payloads/stash/f1/three-tracks/23-abu-dhabi-standard-uts-416dcd98b1267172.js
     interval: 86400
   f1-replay-track-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/6b7fc5e357992a04c5b0cc1a6f13084afb74c4ee/payloads/stash/f1/three-tracks/replay_track_master-8ecdc68f8b635f9b.js
@@ -739,7 +739,7 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2014-interstellar/playlist-current.js
     interval: 86400
   movie-2014-interstellar-vtt:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/b8e21f53d31bbb784256c9e3fc5e3345d7866525/payloads/stash/movies/2014-interstellar/subtitle-current.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c0ba65cb684de5bc72894e1ff79035945bf9e96e/payloads/stash/movies/2014-interstellar/subtitle-current-774b201e54267297.js
     interval: 86400
   movie-2016-the-nice-guys-master:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/a040b1ddf317c10b5bcba97e708bce68b1d2eca7/payloads/stash/movies/2016-the-nice-guys/manifest.js
@@ -1084,13 +1084,13 @@ script-providers:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/8adccc0b0a0119365e909e03d062b488925cb74f/payloads/stash/f1tv/2021/22-abu-dhabi/subtitles-a5bb3e861def0e1f.js
     interval: 86400
   AppleTV.Movie.2004-spider-man-2.SafeBridgeFull.Master.request:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/3540807782ca8497ff4cd594b0f5e4714197138d/payloads/stash/movies/2004-spider-man-2/manifest-b9bfd813434d6b3a.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c0ba65cb684de5bc72894e1ff79035945bf9e96e/payloads/stash/movies/2004-spider-man-2/manifest-3ca83599e6cba6b1.js
     interval: 86400
   AppleTV.Movie.2004-spider-man-2.SafeBridgeFull.Playlist.request:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/3540807782ca8497ff4cd594b0f5e4714197138d/payloads/stash/movies/2004-spider-man-2/playlist-146eef541e02121b.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c0ba65cb684de5bc72894e1ff79035945bf9e96e/payloads/stash/movies/2004-spider-man-2/playlist-62123da7a4dc8003.js
     interval: 86400
   AppleTV.Movie.2004-spider-man-2.SafeBridgeFull.VTT.request:
-    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/3540807782ca8497ff4cd594b0f5e4714197138d/payloads/stash/movies/2004-spider-man-2/subtitle-16d50a7324d956b3.js
+    url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/c0ba65cb684de5bc72894e1ff79035945bf9e96e/payloads/stash/movies/2004-spider-man-2/subtitle-c6cce00a71dc8f07.js
     interval: 86400
   AppleTV.Movie.2003-the-italian-job.SafeBridgeFull.Master.request:
     url: https://raw.githubusercontent.com/rexchen1803/apple-video-subtitles/d6acb019ecc158d8e24a11600a61561d2e6fa00e/payloads/stash/movies/2003-the-italian-job/manifest.js
